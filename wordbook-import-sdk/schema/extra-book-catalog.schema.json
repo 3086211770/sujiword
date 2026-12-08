@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/3086211770/sujiword/extra-book-catalog.schema.json",
+  "title": "SujiWord Extra Book Catalog",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "count", "size", "md5"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9_-]{1,32}$" },
+      "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+      "count": { "type": "integer", "minimum": 1, "maximum": 20000 },
+      "size": { "type": "integer", "minimum": 1, "maximum": 8000000 },
+      "md5": { "type": "string", "pattern": "^[0-9a-f]{32}$" }
+    }
+  }
+}

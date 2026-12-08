@@ -1,0 +1,199 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_words",
+      "description": "在云端公共词书和我的词书中查词或模糊搜索",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 160
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_word_detail",
+      "description": "查询云端单词释义和例句",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "word": {
+            "type": "string",
+            "maxLength": 160
+          }
+        },
+        "required": [
+          "word"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "list_wordbooks",
+      "description": "列出本机词书和公共词书",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_wordbook",
+      "description": "分页读取本机或公共词书内容",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "bookId": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "bookId"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "create_wordbook",
+      "description": "在本机新建词书，需要用户确认，可直接附带要加入的单词",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 160
+            },
+            "maxItems": 100
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "add_words_to_wordbook",
+      "description": "批量加入本机词书，需要用户确认，重复词不再添加",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "bookId": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "words": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 160
+            },
+            "minItems": 1,
+            "maxItems": 100
+          }
+        },
+        "required": [
+          "bookId",
+          "words"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_study_profile",
+      "description": "读取学习档案、薄弱词和记忆",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_study_stats",
+      "description": "读取今日与累计学习统计",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "save_learning_preference",
+      "description": "用户明确表达学习偏好时记录并同步档案，需要确认",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "memory": {
+            "type": "string",
+            "maxLength": 240
+          }
+        },
+        "required": [
+          "memory"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "render_a2ui",
+      "description": "在聊天中渲染原生交互卡片（A2UI v1.0，支持 Text/Column/Row/Card/Button/Divider/Progress/Metric/Chart/Slider/ChoicePicker/CheckBox/Suggestions/Tabs/List/TextField）。支持 {\"path\":\"/xxx\"} 双向数据绑定（如 Slider 与 Chart 同路径实时联动）及 Suggestions 预设追问。同一卡片始终使用相同 surfaceId，先 createSurface 再 updateComponents（含 root 组件），传入已有 surfaceId 可原位更新。",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "messages": { "type": "array", "items": { "type": "object" }, "minItems": 1, "maxItems": 40 },
+          "surfaceId": { "type": "string", "maxLength": 80 }
+        },
+        "required": ["messages"],
+        "additionalProperties": false
+      }
+    }
+  }
+]

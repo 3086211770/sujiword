@@ -1,0 +1,32 @@
+#!速记单词 词书文件 v1
+# 名称: 示例词书
+# 说明: 用于演示第三方导出并导入速记单词的完整格式
+# 学段: cet4
+# 共 2 词
+
+## abandon
+音标: /əˈbændən/ | /əˈbændən/
+义: v. 放弃；抛弃
+义: n. 放任；纵情
+近: abundant|adj. 丰富的 ; abound|v. 大量存在 ; abduct|v. 绑架
+例: They had to abandon the car in the snow. | 他们不得不把车弃置在雪地里。 | abandon
+例: Never abandon hope even in difficult times. | 即使在困难时期也不要放弃希望。 | abandon
+记: a-(加强) + bandon(控制权)，交出控制权即放弃。
+根: a- 加强 ; bandon 控制
+组: abandon oneself to | 沉溺于
+形: abandoned | 过去式/过去分词
+形: abandoning | 现在分词
+考: cet4 | 常见搭配 abandon doing sth.，表示放弃做某事
+
+## unprecedented
+音标: /ʌnˈpresɪdentɪd/ | /ʌnˈpresɪdentɪd/
+义: adj. 史无前例的；空前的
+近: unpredictable|adj. 不可预测的 ; unprejudiced|adj. 无偏见的 ; unpretentious|adj. 谦逊的
+例: The team achieved unprecedented success this year. | 团队今年取得了史无前例的成功。 | unprecedented
+例: The storm caused unprecedented damage to the coast. | 这场风暴给海岸造成了空前的破坏。 | unprecedented
+记: un-(不) + precedent(先例) + -ed(……的) → 没有先例的。
+根: un- 否定 ; precedent 先例 ; -ed ……的
+组: on an unprecedented scale | 以前所未有的规模
+考: cet6 | 阅读高频形容词，常与 scale、level、growth 搭配
+
+# 文件结束 · 共 2 词

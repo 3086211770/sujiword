@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/3086211770/sujiword/wordbook.schema.json",
+  "title": "SujiWord WordBook",
+  "type": "object",
+  "required": ["id", "name", "level", "entries"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "description": { "type": "string", "maxLength": 300 },
+    "level": {
+      "type": "string",
+      "enum": ["junior", "senior", "cet4", "cet6", "kaoyan", "ielts", "toefl", "tem8"]
+    },
+    "source": { "type": "string", "enum": ["builtin", "imported", "custom"] },
+    "createdAt": { "type": "integer", "minimum": 0 },
+    "wordIds": { "type": "array", "items": { "type": "string" } },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/WordEntry" }
+    }
+  },
+  "$defs": {
+    "WordEntry": {
+      "type": "object",
+      "required": ["id", "word", "phonetic", "senses"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "word": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "phonetic": {
+          "type": "object",
+          "required": ["uk", "us"],
+          "properties": {
+            "uk": { "type": "string" },
+            "us": { "type": "string" }
+          }
+        },
+        "senses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["pos", "meaning"],
+            "properties": {
+              "pos": { "type": "string" },
+              "meaning": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "inflections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["form", "label"],
+            "properties": {
+              "form": { "type": "string", "minLength": 1 },
+              "label": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "mnemonic": {
+          "type": "object",
+          "properties": {
+            "tip": { "type": "string" },
+            "roots": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["en", "zh", "highlight"],
+            "properties": {
+              "en": { "type": "string", "minLength": 1 },
+              "zh": { "type": "string", "minLength": 1 },
+              "highlight": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "phrases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["en", "zh"],
+            "properties": {
+              "en": { "type": "string", "minLength": 1 },
+              "zh": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "examPoints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["level", "content"],
+            "properties": {
+              "level": {
+                "type": "string",
+                "enum": ["junior", "senior", "cet4", "cet6", "kaoyan", "ielts", "toefl", "tem8", "ky", "tem4", "news"]
+              },
+              "content": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "distractors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["word", "pos", "meaning"],
+            "properties": {
+              "word": { "type": "string", "minLength": 1 },
+              "pos": { "type": "string" },
+              "meaning": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

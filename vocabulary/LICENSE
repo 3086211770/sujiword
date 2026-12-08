@@ -1,0 +1,7 @@
+# 词条数据集许可协议（CC BY-NC-SA 4.0）
+
+本目录（`vocabulary/`）下由速记单词整合、扩充及精修生成的完整词条数据集采用 **CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享 4.0 国际许可协议）**。
+
+- 完整说明与商业授权联系方式请见仓库根目录 [`DATA-LICENSE`](../DATA-LICENSE)。
+- 上游原始词表的 MIT / CC 版权声明请见仓库根目录 [`NOTICE.md`](../NOTICE.md) 以及各子目录内的原始 `LICENSE.txt` / `NOTICE.md`。
+- 协议全文：https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

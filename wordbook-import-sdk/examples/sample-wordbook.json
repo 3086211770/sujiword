@@ -1,0 +1,47 @@
+{
+  "id": "sample-cet4",
+  "name": "示例四级核心词",
+  "description": "标准 JSON 词书对接示例",
+  "level": "cet4",
+  "source": "imported",
+  "createdAt": 1796800000000,
+  "wordIds": ["abandon"],
+  "entries": [
+    {
+      "id": "abandon",
+      "word": "abandon",
+      "phonetic": { "uk": "/əˈbændən/", "us": "/əˈbændən/" },
+      "senses": [
+        { "pos": "v.", "meaning": "放弃；抛弃" },
+        { "pos": "n.", "meaning": "放任；纵情" }
+      ],
+      "inflections": [
+        { "form": "abandoned", "label": "过去式/过去分词" },
+        { "form": "abandoning", "label": "现在分词" }
+      ],
+      "mnemonic": {
+        "tip": "a-(加强) + bandon(控制权)，交出控制权即放弃。",
+        "roots": ["a- 加强", "bandon 控制"]
+      },
+      "examples": [
+        {
+          "en": "They had to abandon the car in the snow.",
+          "zh": "他们不得不把车弃置在雪地里。",
+          "highlight": "abandon"
+        },
+        {
+          "en": "Never abandon hope even in difficult times.",
+          "zh": "即使在困难时期也不要放弃希望。",
+          "highlight": "abandon"
+        }
+      ],
+      "phrases": [{ "en": "abandon oneself to", "zh": "沉溺于" }],
+      "examPoints": [{ "level": "cet4", "content": "常见搭配 abandon doing sth.，表示放弃做某事" }],
+      "distractors": [
+        { "word": "abundant", "pos": "adj.", "meaning": "丰富的" },
+        { "word": "abound", "pos": "v.", "meaning": "大量存在" },
+        { "word": "abduct", "pos": "v.", "meaning": "绑架" }
+      ]
+    }
+  ]
+}

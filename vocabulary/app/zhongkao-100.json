@@ -1,0 +1,7802 @@
+{
+  "id": "zhongkao-100",
+  "name": "中考核心词 100",
+  "description": "中考高频核心词，配形近词辨析、趣味例句与考法",
+  "level": "zhongkao",
+  "source": "builtin",
+  "createdAt": 0,
+  "wordIds": [
+    "quiet",
+    "quite",
+    "accept",
+    "except",
+    "affect",
+    "effect",
+    "weather",
+    "whether",
+    "later",
+    "latter",
+    "desert",
+    "dessert",
+    "principle",
+    "principal",
+    "adapt",
+    "adopt",
+    "loose",
+    "lose",
+    "cloth",
+    "clothes",
+    "breathe",
+    "breath",
+    "believe",
+    "belief",
+    "choose",
+    "choice",
+    "form",
+    "from",
+    "here",
+    "hear",
+    "wear",
+    "where",
+    "their",
+    "there",
+    "sea",
+    "see",
+    "week",
+    "weak",
+    "meat",
+    "meet",
+    "right",
+    "write",
+    "night",
+    "light",
+    "wonder",
+    "wander",
+    "angel",
+    "angle",
+    "through",
+    "though",
+    "thought",
+    "brave",
+    "grave",
+    "island",
+    "fever",
+    "hunger",
+    "hungry",
+    "garden",
+    "golden",
+    "import",
+    "export",
+    "express",
+    "expert",
+    "expect",
+    "experience",
+    "country",
+    "invent",
+    "invest",
+    "invite",
+    "produce",
+    "product",
+    "protect",
+    "object",
+    "subject",
+    "metal",
+    "medal",
+    "mental",
+    "price",
+    "prize",
+    "police",
+    "policy",
+    "polite",
+    "rise",
+    "raise",
+    "close",
+    "crowd",
+    "crown",
+    "fight",
+    "flight",
+    "sound",
+    "found",
+    "ground",
+    "head",
+    "lead",
+    "read",
+    "wake",
+    "lake",
+    "shake",
+    "snake",
+    "receive"
+  ],
+  "entries": [
+    {
+      "id": "quiet",
+      "word": "quiet",
+      "phonetic": {
+        "uk": "/ˈkwaɪət/",
+        "us": "/ˈkwaɪət/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "安静的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "quite",
+          "pos": "adv.",
+          "meaning": "相当"
+        },
+        {
+          "word": "quit",
+          "pos": "v.",
+          "meaning": "放弃"
+        },
+        {
+          "word": "quiz",
+          "pos": "n.",
+          "meaning": "小测验"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The quiet boy in class suddenly danced on the desk.",
+          "zh": "班里最安静的男生突然在桌上跳舞",
+          "cloze": "The ______ boy in class suddenly danced on the desk."
+        },
+        {
+          "en": "Be quiet! The baby thinks we are all statues.",
+          "zh": "小声点！宝宝以为我们都是雕像",
+          "cloze": "Be ______! The baby thinks we are all statues."
+        }
+      ],
+      "mnemonic": {
+        "tip": "quiet(安静的)比 quite(相当)多一个 e——像捂住的嘴，安静得连一声 e 都不敢出"
+      },
+      "phrases": [
+        {
+          "en": "keep quiet",
+          "zh": "保持安静"
+        },
+        {
+          "en": "quiet down",
+          "zh": "安静下来"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "quieter",
+          "label": "比较级"
+        },
+        {
+          "form": "quietest",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析与拼写：quiet(安静的)/quite(相当)/quit(放弃)只差一两个字母；\"请安静\"是 Be quiet!，不能写成 Be quite!"
+        },
+        {
+          "level": "senior",
+          "content": "quiet 可作动词\"使平静\"，如 quiet the crying baby(哄宝宝止哭)；写作中 a quiet street 比 a not-noisy street 地道得多"
+        }
+      ]
+    },
+    {
+      "id": "quite",
+      "word": "quite",
+      "phonetic": {
+        "uk": "/kwaɪt/",
+        "us": "/kwaɪt/"
+      },
+      "senses": [
+        {
+          "pos": "adv.",
+          "meaning": "相当，十分"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "quiet",
+          "pos": "adj.",
+          "meaning": "安静的"
+        },
+        {
+          "word": "quit",
+          "pos": "v.",
+          "meaning": "放弃"
+        },
+        {
+          "word": "quiz",
+          "pos": "n.",
+          "meaning": "小测验"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My cat is quite sure that the house is hers.",
+          "zh": "我家猫十分确信这房子是她的",
+          "cloze": "My cat is ______ sure that the house is hers."
+        },
+        {
+          "en": "Grandma laughed quite hard at Dad's potato joke.",
+          "zh": "奶奶被爸爸的土豆笑话逗得够呛",
+          "cloze": "Grandma laughed ______ hard at Dad's potato joke."
+        }
+      ],
+      "mnemonic": {
+        "tip": "quiet(安静的)里跑掉一个 e 就成 quite(相当)——他安静得\"相当\"反常，原来那声 e 是被吓跑的"
+      },
+      "phrases": [
+        {
+          "en": "quite a few",
+          "zh": "相当多"
+        },
+        {
+          "en": "quite right",
+          "zh": "十分正确"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "quite 修饰形容词、副词原级(quite good)，不能修饰比较级(×quite better)；拼写辨析：quite 无 e，quiet 有 e"
+        },
+        {
+          "level": "senior",
+          "content": "quite a + 名词表示\"了不起的/相当\"(quite a hero)；quite 与 rather：rather 可接比较级和贬义形容词，quite 多接褒义；quite three hours 中 quite 表\"整整\""
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "word": "accept",
+      "phonetic": {
+        "uk": "/əkˈsept/",
+        "us": "/əkˈsept/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "接受"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "except",
+          "pos": "prep.",
+          "meaning": "除了"
+        },
+        {
+          "word": "expect",
+          "pos": "v.",
+          "meaning": "期待"
+        },
+        {
+          "word": "concept",
+          "pos": "n.",
+          "meaning": "概念"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My dog will only accept pizza, never cheap dog food.",
+          "zh": "我家狗只接受披萨，不吃便宜狗粮",
+          "cloze": "My dog will only ______ pizza, never cheap dog food."
+        },
+        {
+          "en": "Please accept my apology and this half-eaten cookie.",
+          "zh": "请接受我的道歉，还有这半块饼干",
+          "cloze": "Please ______ my apology and this half-eaten cookie."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ac(向)+cept(拿)→伸手把东西拿过来→接受；accept 的 ac 是向里抓，except 的 ex 是向外推",
+        "roots": [
+          "ac- 向，加强",
+          "cept 拿，抓"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "accept an apology",
+          "zh": "接受道歉"
+        },
+        {
+          "en": "accept the challenge",
+          "zh": "接受挑战"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "accepted",
+          "label": "过去式"
+        },
+        {
+          "form": "accepts",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "accept(主观上接受)与 receive(客观上收到)辨析：I received his gift but didn't accept it. 我收到了礼物但没有接受；accept 后直接接名词或动名词，不接不定式"
+        },
+        {
+          "level": "senior",
+          "content": "固定搭配 accept...as...(把…接受为/当作)：We accepted her as our new monitor.；写作高频 accept the fact that... 接受…的事实"
+        }
+      ]
+    },
+    {
+      "id": "except",
+      "word": "except",
+      "phonetic": {
+        "uk": "/ɪkˈsept/",
+        "us": "/ɪkˈsept/"
+      },
+      "senses": [
+        {
+          "pos": "prep.",
+          "meaning": "除了"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "expect",
+          "pos": "v.",
+          "meaning": "期待"
+        },
+        {
+          "word": "accept",
+          "pos": "v.",
+          "meaning": "接受"
+        },
+        {
+          "word": "expert",
+          "pos": "n.",
+          "meaning": "专家"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Everyone came to my party except my lazy cat.",
+          "zh": "大家都来参加派对，除了我家懒猫",
+          "cloze": "Everyone came to my party ______ my lazy cat."
+        },
+        {
+          "en": "I eat everything except the green things on my plate.",
+          "zh": "我啥都吃，除了盘子里的绿色东西",
+          "cloze": "I eat everything ______ the green things on my plate."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ex(向外)+cept(拿)→把这一个拿出去不算→除了；accept 向里拿是接受，except 向外拿是排除",
+        "roots": [
+          "ex- 向外",
+          "cept 拿，抓"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "except for",
+          "zh": "除了…之外；要不是"
+        },
+        {
+          "en": "nothing except",
+          "zh": "除了…之外什么也没有"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "excepted",
+          "label": "过去式（v. 把…除外）"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "except(除…外，不包括)与 besides(除…外，还包括)辨析：All passed except Tom.(Tom 没过) / All passed besides Tom.(Tom 也过了)；拼写勿与 accept(接受)混淆"
+        },
+        {
+          "level": "senior",
+          "content": "except for 表示整体肯定、局部否定：Your essay is perfect except for two typos.(你的作文完美，就是有两处笔误)；except 后还可接 that 从句"
+        }
+      ]
+    },
+    {
+      "id": "affect",
+      "word": "affect",
+      "phonetic": {
+        "uk": "/əˈfekt/",
+        "us": "/əˈfekt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "影响"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "effect",
+          "pos": "n.",
+          "meaning": "效果"
+        },
+        {
+          "word": "effort",
+          "pos": "n.",
+          "meaning": "努力"
+        },
+        {
+          "word": "afford",
+          "pos": "v.",
+          "meaning": "买得起"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Rain can affect my mood, but never my dessert.",
+          "zh": "下雨能影响我心情，影响不了甜点",
+          "cloze": "Rain can ______ my mood, but never my dessert."
+        },
+        {
+          "en": "Dad's loud singing can affect the whole neighborhood.",
+          "zh": "爸爸的大嗓门能影响整个小区",
+          "cloze": "Dad's loud singing can ______ the whole neighborhood."
+        }
+      ],
+      "mnemonic": {
+        "tip": "af(向)+fect(做)→对某人某事做了什么→产生影响；记住 affect 是动词\"影响\"，effect 是名词\"效果\"",
+        "roots": [
+          "af- 向，加强",
+          "fect 做，作"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "be affected by",
+          "zh": "受…影响"
+        },
+        {
+          "en": "affect the climate",
+          "zh": "影响气候"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "affected",
+          "label": "过去式"
+        },
+        {
+          "form": "affects",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "affect(动词，影响)与 effect(名词，效果)辨析：The rain affected our plan. = The rain had an effect on our plan.；易错拼写 affect 以 a 开头，effect 以 e 开头"
+        },
+        {
+          "level": "senior",
+          "content": "affect 还有\"疾病侵袭、情感打动\"义：She was deeply affected by the film.(她被电影深深打动)；写作中 affect 作\"影响\"比 influence 更常见于负面语境"
+        }
+      ]
+    },
+    {
+      "id": "effect",
+      "word": "effect",
+      "phonetic": {
+        "uk": "/ɪˈfekt/",
+        "us": "/ɪˈfekt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "效果，影响"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "affect",
+          "pos": "v.",
+          "meaning": "影响"
+        },
+        {
+          "word": "effort",
+          "pos": "n.",
+          "meaning": "努力"
+        },
+        {
+          "word": "afford",
+          "pos": "v.",
+          "meaning": "买得起"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The magic trick had no effect on my little brother.",
+          "zh": "那个魔术对弟弟毫无效果",
+          "cloze": "The magic trick had no ______ on my little brother."
+        },
+        {
+          "en": "The rainy day had a sleepy effect on all of us.",
+          "zh": "下雨天让我们全都昏昏欲睡",
+          "cloze": "The rainy day had a sleepy ______ on all of us."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ef(向外)+fect(做)→做出来的结果→效果；effect 是名词\"效果\"，affect 是动词\"影响\"，a 开头是动作，e 开头是结果",
+        "roots": [
+          "ef- 向外",
+          "fect 做，作"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "have an effect on",
+          "zh": "对…有影响"
+        },
+        {
+          "en": "take effect",
+          "zh": "生效，起作用"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "effects",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：affect 是动词\"影响\"，effect 是名词\"效果\"：The news affected him. / The news had a great effect on him.；固定搭配 have an effect on 中用 an 不用 a"
+        },
+        {
+          "level": "senior",
+          "content": "effect 还可作动词\"使实现\"：effect changes(实现变革)，属熟词僻义；写作高频 come into effect(生效) / side effect(副作用)"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "word": "weather",
+      "phonetic": {
+        "uk": "/ˈweðə(r)/",
+        "us": "/ˈweðər/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "天气"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "whether",
+          "pos": "conj.",
+          "meaning": "是否"
+        },
+        {
+          "word": "feather",
+          "pos": "n.",
+          "meaning": "羽毛"
+        },
+        {
+          "word": "leather",
+          "pos": "n.",
+          "meaning": "皮革"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Bad weather is the best excuse to stay in bed.",
+          "zh": "坏天气是赖床最好的借口",
+          "cloze": "Bad ______ is the best excuse to stay in bed."
+        },
+        {
+          "en": "Today's weather is confused: sunny, rainy, and snowy at once.",
+          "zh": "今天的天气糊涂了，晴雨雪一起来",
+          "cloze": "Today's ______ is confused: sunny, rainy, and snowy at once."
+        }
+      ],
+      "mnemonic": {
+        "tip": "weather(天气)是\"天\"(wea 像 wind)在 ther 那边变脸；比 whether(是否)少一个 h——天气(weather)说变就变，哪有那么多\"是否\"(whether)"
+      },
+      "phrases": [
+        {
+          "en": "weather forecast",
+          "zh": "天气预报"
+        },
+        {
+          "en": "in all weathers",
+          "zh": "风雨无阻"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "weathers",
+          "label": "复数/三单（v. 渡过）"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "weather(天气，名词)与 whether(是否，连词)拼写辨析：whether 引导宾语从句，weather 问天气：I don't know whether it will rain. / What fine weather!；weather 是不可数名词，不加 a"
+        },
+        {
+          "level": "senior",
+          "content": "weather 可作动词\"经受住、渡过\"：weather the storm(渡过难关)，写作高分表达；名词 weather 不可数，但 climate(气候)为可数名词，注意区分"
+        }
+      ]
+    },
+    {
+      "id": "whether",
+      "word": "whether",
+      "phonetic": {
+        "uk": "/ˈweðə(r)/",
+        "us": "/ˈweðər/"
+      },
+      "senses": [
+        {
+          "pos": "conj.",
+          "meaning": "是否"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "weather",
+          "pos": "n.",
+          "meaning": "天气"
+        },
+        {
+          "word": "either",
+          "pos": "pron.",
+          "meaning": "任一"
+        },
+        {
+          "word": "neither",
+          "pos": "pron.",
+          "meaning": "两者都不"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I can't tell whether my cat is smart or evil.",
+          "zh": "说不清我家猫是聪明还是坏",
+          "cloze": "I can't tell ______ my cat is smart or evil."
+        },
+        {
+          "en": "Ask Dad whether the dog ate the homework again.",
+          "zh": "问问爸爸，狗是不是又吃了作业",
+          "cloze": "Ask Dad ______ the dog ate the homework again."
+        }
+      ],
+      "mnemonic": {
+        "tip": "whether(是否)比 weather(天气)多一个 h——两个选择 h 站在中间问\"是 h 还是不 h\"，所以是\"是否\""
+      },
+      "phrases": [
+        {
+          "en": "whether or not",
+          "zh": "是否，无论是否"
+        },
+        {
+          "en": "whether...or...",
+          "zh": "是…还是…"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "whether 与 if 辨析：表示\"是否\"时两者都可引导宾语从句(I wonder whether/if he is at home)；但 whether 可与 or not 直接连用(×if or not)，句首引导主语从句只能用 whether"
+        },
+        {
+          "level": "senior",
+          "content": "whether 引导让步状语从句\"无论是否\"：Whether you agree or not, I will go.；与 weather(天气)的拼写辨析是常考易错点，whether 中间那条 h 就是\"犹豫的一根横杆\""
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "word": "later",
+      "phonetic": {
+        "uk": "/ˈleɪtə(r)/",
+        "us": "/ˈleɪtər/"
+      },
+      "senses": [
+        {
+          "pos": "adv.",
+          "meaning": "后来，稍后"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "latter",
+          "pos": "n.",
+          "meaning": "后者"
+        },
+        {
+          "word": "letter",
+          "pos": "n.",
+          "meaning": "信"
+        },
+        {
+          "word": "ladder",
+          "pos": "n.",
+          "meaning": "梯子"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's eat ice cream now and worry later.",
+          "zh": "先吃冰淇淋，担心的事稍后再说",
+          "cloze": "Let's eat ice cream now and worry ______."
+        },
+        {
+          "en": "Five minutes later, the turtle finally finished the race.",
+          "zh": "五分钟后，乌龟终于跑完了比赛",
+          "cloze": "Five minutes ______, the turtle finally finished the race."
+        }
+      ],
+      "mnemonic": {
+        "tip": "late(迟的)+r→迟到之后的事→后来、稍后；latter(后者)双写 t，是\"两者中的后者\"，比 letter(信)少一个 e"
+      },
+      "phrases": [
+        {
+          "en": "sooner or later",
+          "zh": "迟早"
+        },
+        {
+          "en": "see you later",
+          "zh": "回头见"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "latest",
+          "label": "最高级（late 的）"
+        },
+        {
+          "form": "late",
+          "label": "原级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "later(后来，副词)与 latter(后者)辨析：two weeks later 两周后；the latter 后者(与 the former 前者对应)；later 单独放在句末常表\"后来\"，不能与 two weeks 位置随意调换"
+        },
+        {
+          "level": "senior",
+          "content": "later on(后来，稍后)比 later 更口语；\"一段时间+later\"用于过去时，\"in + 一段时间\"用于将来时：He left. Two hours later he returned. / He will return in two hours."
+        }
+      ]
+    },
+    {
+      "id": "latter",
+      "word": "latter",
+      "phonetic": {
+        "uk": "/ˈlætə(r)/",
+        "us": "/ˈlætər/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "后者"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "后者的，末尾的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "later",
+          "pos": "adv.",
+          "meaning": "后来"
+        },
+        {
+          "word": "letter",
+          "pos": "n.",
+          "meaning": "信"
+        },
+        {
+          "word": "ladder",
+          "pos": "n.",
+          "meaning": "梯子"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mom bought an apple and a cake; I ate the latter.",
+          "zh": "妈妈买了苹果和蛋糕，我吃了后者",
+          "cloze": "Mom bought an apple and a cake; I ate the ______."
+        },
+        {
+          "en": "The latter train is slower, but it has better snacks.",
+          "zh": "后一班车更慢，但零食更好吃",
+          "cloze": "The ______ train is slower, but it has better snacks."
+        }
+      ],
+      "mnemonic": {
+        "tip": "latter(后者)比 letter(信)少一个 e，双写 t——两个选项站在台上，后者(latter)排在\"late 迟到\"的那个位置"
+      },
+      "phrases": [
+        {
+          "en": "the former...the latter...",
+          "zh": "前者…后者…"
+        },
+        {
+          "en": "the latter half",
+          "zh": "后半段"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "the latter(后者)必须与 the former(前者)成对出现，指代前文提到的两个人或物中的第二个；不可用 latter 代替 later 表\"稍后\"：×See you latter"
+        },
+        {
+          "level": "senior",
+          "content": "latter 作形容词表\"末尾的、后半期的\"：the latter years of his life(他的晚年)；与 later 拼写仅差一个字母，考试常互设陷阱"
+        }
+      ]
+    },
+    {
+      "id": "desert",
+      "word": "desert",
+      "phonetic": {
+        "uk": "/ˈdezət/",
+        "us": "/ˈdezərt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "沙漠"
+        },
+        {
+          "pos": "v.",
+          "meaning": "抛弃，遗弃"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "dessert",
+          "pos": "n.",
+          "meaning": "甜点"
+        },
+        {
+          "word": "deserve",
+          "pos": "v.",
+          "meaning": "应得"
+        },
+        {
+          "word": "desire",
+          "pos": "v.",
+          "meaning": "渴望"
+        }
+      ],
+      "examples": [
+        {
+          "en": "In the desert, even the cactus looks for water.",
+          "zh": "沙漠里连仙人掌都在找水",
+          "cloze": "In the ______, even the cactus looks for water."
+        },
+        {
+          "en": "My goldfish tried to desert me, but the bowl is round.",
+          "zh": "金鱼想抛弃我，可鱼缸是圆的",
+          "cloze": "My goldfish tried to ______ me, but the bowl is round."
+        }
+      ],
+      "mnemonic": {
+        "tip": "desert 少一个 s 是沙漠，dessert 双写 s 是甜点——沙漠里没有第二份(s)甜点，所以甜点的 s 要多一个(餐后才上)"
+      },
+      "phrases": [
+        {
+          "en": "the Sahara Desert",
+          "zh": "撒哈拉沙漠"
+        },
+        {
+          "en": "desert a friend",
+          "zh": "抛弃朋友"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "deserts",
+          "label": "复数/三单"
+        },
+        {
+          "form": "deserted",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "desert 与 dessert 拼写辨析：desert 读 /ˈdezət/(沙漠)，dessert 读 /dɪˈzɜːt/(甜点)，记住\"甜点双写 s，想吃两份\"；desert 作名词是可数名词：a desert"
+        },
+        {
+          "level": "senior",
+          "content": "desert 作动词读 /dɪˈzɜːt/，意为\"抛弃、擅离\"：He deserted his post.(他擅离职守)；过去式 deserted 还可作形容词\"荒废的、无人的\"：a deserted village(荒村)"
+        }
+      ]
+    },
+    {
+      "id": "dessert",
+      "word": "dessert",
+      "phonetic": {
+        "uk": "/dɪˈzɜːt/",
+        "us": "/dɪˈzɜːrt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "甜点"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "desert",
+          "pos": "n.",
+          "meaning": "沙漠"
+        },
+        {
+          "word": "deserve",
+          "pos": "v.",
+          "meaning": "应得"
+        },
+        {
+          "word": "desire",
+          "pos": "v.",
+          "meaning": "渴望"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Eat dessert first, because life is short.",
+          "zh": "先吃甜点，人生苦短嘛",
+          "cloze": "Eat ______ first, because life is short."
+        },
+        {
+          "en": "I save room for dessert by skipping dinner entirely.",
+          "zh": "我靠不吃晚饭给甜点腾肚子",
+          "cloze": "I save room for ______ by skipping dinner entirely."
+        }
+      ],
+      "mnemonic": {
+        "tip": "dessert 双写 s 像两勺冰淇淋——甜点要吃\"两份\"(ss)；desert 只有一个 s，沙漠里连半份都别想"
+      },
+      "phrases": [
+        {
+          "en": "for dessert",
+          "zh": "作为甜点"
+        },
+        {
+          "en": "dessert menu",
+          "zh": "甜点单"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "desserts",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "dessert(甜点)与 desert(沙漠)辨析的关键是 s 的个数：ss 像两份甜点；dessert 可数：three desserts 三份甜点"
+        },
+        {
+          "level": "senior",
+          "content": "dessert 重音在第二音节 /dɪˈzɜːt/，与 desert(沙漠)的 /ˈdezət/ 重音不同；阅读中见到 a rich dessert 指\"甜腻的甜点\"，rich 不是\"富有\""
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "word": "principle",
+      "phonetic": {
+        "uk": "/ˈprɪnsəpl/",
+        "us": "/ˈprɪnsəpl/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "原则，准则"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "principal",
+          "pos": "n.",
+          "meaning": "校长"
+        },
+        {
+          "word": "prince",
+          "pos": "n.",
+          "meaning": "王子"
+        },
+        {
+          "word": "prison",
+          "pos": "n.",
+          "meaning": "监狱"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My principle is simple: never share my chocolate.",
+          "zh": "我的原则很简单：绝不分享巧克力",
+          "cloze": "My ______ is simple: never share my chocolate."
+        },
+        {
+          "en": "He won't break his principles, even for free pizza.",
+          "zh": "就算免费披萨，他也不破原则",
+          "cloze": "He won't break his ______, even for free pizza."
+        }
+      ],
+      "mnemonic": {
+        "tip": "principle 以 -ple 结尾，像 people(人们)遵守的规则——原则；principal 以 -pal 结尾，像 pal(伙伴)，校长是学校的\"大伙伴\"",
+        "roots": [
+          "prin- 第一，首要",
+          "cip 抓，握"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "in principle",
+          "zh": "原则上"
+        },
+        {
+          "en": "stick to one's principles",
+          "zh": "坚持原则"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "principles",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "principle(原则，-ple)与 principal(校长/主要的，-pal)拼写辨析：校长是 principal，原则是 principle；两者发音相同，靠词义区分拼写"
+        },
+        {
+          "level": "senior",
+          "content": "principle 表\"原理、法则\"：the principles of physics(物理原理)；by principle 意为\"根据原则\"；写作高频 against my principles(违背我的原则)"
+        }
+      ]
+    },
+    {
+      "id": "principal",
+      "word": "principal",
+      "phonetic": {
+        "uk": "/ˈprɪnsəpl/",
+        "us": "/ˈprɪnsəpl/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "校长"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "主要的，首要的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "principle",
+          "pos": "n.",
+          "meaning": "原则"
+        },
+        {
+          "word": "prince",
+          "pos": "n.",
+          "meaning": "王子"
+        },
+        {
+          "word": "prison",
+          "pos": "n.",
+          "meaning": "监狱"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our principal dances better than the whole school.",
+          "zh": "校长跳舞比全校师生都好",
+          "cloze": "Our ______ dances better than the whole school."
+        },
+        {
+          "en": "The principal reason I love school is the lunch menu.",
+          "zh": "我爱上学主要是因为午饭菜单",
+          "cloze": "The ______ reason I love school is the lunch menu."
+        }
+      ],
+      "mnemonic": {
+        "tip": "principal 以 -pal 结尾——校长是全校最大的 pal(伙伴、哥们)；principal 里还藏着 cap(帽子)，校长有大盖帽"
+      },
+      "phrases": [
+        {
+          "en": "the principal reason",
+          "zh": "主要原因"
+        },
+        {
+          "en": "school principal",
+          "zh": "校长"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "principals",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "principal 双重身份：名词\"校长\"(the school principal)与形容词\"主要的\"(the principal road 主干道)；与 principle(原则)拼写辨析：pal 是人，ple 是规则"
+        },
+        {
+          "level": "senior",
+          "content": "the principal of a university 在英式英语中也可指\"大学校长\"；作形容词常替换 main：the principal aim(主要目标)，写作中更正式；勿与 principle 混用：×a man of great principal"
+        }
+      ]
+    },
+    {
+      "id": "adapt",
+      "word": "adapt",
+      "phonetic": {
+        "uk": "/əˈdæpt/",
+        "us": "/əˈdæpt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "适应"
+        },
+        {
+          "pos": "v.",
+          "meaning": "改编"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "adopt",
+          "pos": "v.",
+          "meaning": "收养，采用"
+        },
+        {
+          "word": "adept",
+          "pos": "adj.",
+          "meaning": "熟练的"
+        },
+        {
+          "word": "adorn",
+          "pos": "v.",
+          "meaning": "装饰"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Cats adapt to any new box in five minutes.",
+          "zh": "猫五分钟就能适应任何新纸箱",
+          "cloze": "Cats ______ to any new box in five minutes."
+        },
+        {
+          "en": "They will adapt my silly story into a cartoon.",
+          "zh": "他们要把我的傻故事改编成动画片",
+          "cloze": "They will ______ my silly story into a cartoon."
+        }
+      ],
+      "mnemonic": {
+        "tip": "adapt 中间是 apt(合适的)——把自己变合适就是\"适应\"；adopt 中间是 opt(选择)——选一个孩子回家是\"收养\"",
+        "roots": [
+          "ad- 向，使",
+          "apt 合适"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "adapt to",
+          "zh": "适应"
+        },
+        {
+          "en": "adapt...from",
+          "zh": "根据…改编"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "adapted",
+          "label": "过去式"
+        },
+        {
+          "form": "adapts",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "adapt(适应)与 adopt(收养，采用)拼写辨析：adapt-to 适应环境，adopt 一个孩子；固定搭配 adapt to + 名词/代词：adapt to the weather"
+        },
+        {
+          "level": "senior",
+          "content": "adapt 有两个常考义：\"适应\"(adapt to the new life)和\"改编\"(adapt the novel for the screen)；写作高频 adapt oneself to(使自己适应)"
+        }
+      ]
+    },
+    {
+      "id": "adopt",
+      "word": "adopt",
+      "phonetic": {
+        "uk": "/əˈdɒpt/",
+        "us": "/əˈdɑːpt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "收养，采用"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "adapt",
+          "pos": "v.",
+          "meaning": "适应"
+        },
+        {
+          "word": "adept",
+          "pos": "adj.",
+          "meaning": "熟练的"
+        },
+        {
+          "word": "adorn",
+          "pos": "v.",
+          "meaning": "装饰"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We wanted to adopt one cat, but we got three.",
+          "zh": "本想收养一只猫，结果来了三只",
+          "cloze": "We wanted to ______ one cat, but we got three."
+        },
+        {
+          "en": "Let's adopt this crazy plan before Dad finds the map.",
+          "zh": "趁爸爸没找到地图，采用这个疯狂计划",
+          "cloze": "Let's ______ this crazy plan before Dad finds the map."
+        }
+      ],
+      "mnemonic": {
+        "tip": "adopt 中间是 opt(选择)——选一个孩子回家是\"收养\"，选一个方案是\"采用\"；adapt 中间是 apt(合适)——让自己变合适就是\"适应\"",
+        "roots": [
+          "ad- 向，使",
+          "opt 选择"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "adopt a child",
+          "zh": "收养一个孩子"
+        },
+        {
+          "en": "adopt a method",
+          "zh": "采用一种方法"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "adopted",
+          "label": "过去式"
+        },
+        {
+          "form": "adopts",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "adopt(收养，采用)与 adapt(适应，改编)一字之差：adopt a child 收养孩子，adapt to the city 适应城市；两种意思都接名词，但适应搭配介词 to"
+        },
+        {
+          "level": "senior",
+          "content": "adopt 还有\"采纳、通过\"义：The plan was adopted.(计划被采纳)；写作高频 adopt an attitude/tone(采取某种态度)；与 adept(熟练的)拼写区分，adept 是形容词"
+        }
+      ]
+    },
+    {
+      "id": "loose",
+      "word": "loose",
+      "phonetic": {
+        "uk": "/luːs/",
+        "us": "/luːs/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "松的，宽松的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "lose",
+          "pos": "v.",
+          "meaning": "丢失"
+        },
+        {
+          "word": "close",
+          "pos": "adj.",
+          "meaning": "近的"
+        },
+        {
+          "word": "choose",
+          "pos": "v.",
+          "meaning": "选择"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My loose tooth talks when I drink soup.",
+          "zh": "我那颗松动的牙喝汤时会说话",
+          "cloze": "My ______ tooth talks when I drink soup."
+        },
+        {
+          "en": "These loose pants could hold two big watermelons.",
+          "zh": "这条松垮的裤子能装下两个大西瓜",
+          "cloze": "These ______ pants could hold two big watermelons."
+        }
+      ],
+      "mnemonic": {
+        "tip": "loose 的 oo 像两个大窟窿——松得直漏风；lose 只有一个 o，东西\"丢\"一个少一个"
+      },
+      "phrases": [
+        {
+          "en": "loose clothes",
+          "zh": "宽松的衣服"
+        },
+        {
+          "en": "a loose tooth",
+          "zh": "松动的牙齿"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "looser",
+          "label": "比较级"
+        },
+        {
+          "form": "loosest",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "loose(松的，形容词)与 lose(丢失，动词)辨析：a loose button(松动的扣子) vs lose your button(弄丢扣子)；拼写口诀：松的 oo 两个洞，丢的 o 只一个"
+        },
+        {
+          "level": "senior",
+          "content": "loose 还可作动词\"释放、松开\"(loose the dog 放开狗)；派生词 loosely(松散地)；写作中 set loose(释放)为地道搭配"
+        }
+      ]
+    },
+    {
+      "id": "lose",
+      "word": "lose",
+      "phonetic": {
+        "uk": "/luːz/",
+        "us": "/luːz/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "丢失"
+        },
+        {
+          "pos": "v.",
+          "meaning": "输掉"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "loose",
+          "pos": "adj.",
+          "meaning": "松的"
+        },
+        {
+          "word": "close",
+          "pos": "adj.",
+          "meaning": "近的"
+        },
+        {
+          "word": "nose",
+          "pos": "n.",
+          "meaning": "鼻子"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I always lose my keys, even when I hold them.",
+          "zh": "我总弄丢钥匙，哪怕正拿在手里",
+          "cloze": "I always ______ my keys, even when I hold them."
+        },
+        {
+          "en": "Our team will lose if the cat keeps refereeing.",
+          "zh": "要是猫继续当裁判，我们队必输",
+          "cloze": "Our team will ______ if the cat keeps refereeing."
+        }
+      ],
+      "mnemonic": {
+        "tip": "lose 的发音 /luːz/ 像\"噜滋\"一声滑走了——丢失；它的过去式 lost 中 o 也只剩一个"
+      },
+      "phrases": [
+        {
+          "en": "lose weight",
+          "zh": "减肥，体重下降"
+        },
+        {
+          "en": "lose one's way",
+          "zh": "迷路"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "lost",
+          "label": "过去式/过去分词"
+        },
+        {
+          "form": "loses",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "lose(丢失/输)与 loose(松的)辨析：get lost 迷路，a loose tooth 松动的牙；注意 lose 过去式是 lost，不要写成 losed；lose a game 输掉比赛"
+        },
+        {
+          "level": "senior",
+          "content": "lose 还有\"浪费、错过\"义：lose no time in doing(抓紧时间做)；派生词 loss(损失，名词)、lost(迷路的)；写作高频 lose heart(灰心)"
+        }
+      ]
+    },
+    {
+      "id": "cloth",
+      "word": "cloth",
+      "phonetic": {
+        "uk": "/klɒθ/",
+        "us": "/klɔːθ/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "布，布料"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "clothes",
+          "pos": "n.",
+          "meaning": "衣服"
+        },
+        {
+          "word": "clothing",
+          "pos": "n.",
+          "meaning": "服装"
+        },
+        {
+          "word": "clothe",
+          "pos": "v.",
+          "meaning": "给穿衣"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Grandma turns a piece of cloth into a cape.",
+          "zh": "奶奶把一块布变成了一件披风",
+          "cloze": "Grandma turns a piece of ______ into a cape."
+        },
+        {
+          "en": "The magician waved a red cloth and my watch vanished.",
+          "zh": "魔术师挥了挥红布，我的表就没了",
+          "cloze": "The magician waved a red ______ and my watch vanished."
+        }
+      ],
+      "mnemonic": {
+        "tip": "cloth 以 th 结尾发音 /θ/，像轻轻抖布的\"嘶\"声；clothes 多了 es 是\"做成的衣服\"，cloth 是原材料"
+      },
+      "phrases": [
+        {
+          "en": "a piece of cloth",
+          "zh": "一块布"
+        },
+        {
+          "en": "table cloth",
+          "zh": "桌布"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "cloths",
+          "label": "复数（多块布）"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "cloth(布，可数/不可数)与 clothes(衣服，复数)辨析：a cloth 一块布(擦桌布)，clothes 统称衣服，不能说 a clothes；clothes 前用复数动词"
+        },
+        {
+          "level": "senior",
+          "content": "cloth 指\"布料\"时不可数，指\"特种用途的布\"时可数(如 a floor cloth)；与 clothing(服装总称，不可数)、clothe(动词，给穿衣)构成同根词链，阅读常混排"
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "word": "clothes",
+      "phonetic": {
+        "uk": "/kləʊðz/",
+        "us": "/kloʊðz/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "衣服"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "cloth",
+          "pos": "n.",
+          "meaning": "布"
+        },
+        {
+          "word": "clothing",
+          "pos": "n.",
+          "meaning": "服装"
+        },
+        {
+          "word": "close",
+          "pos": "adj.",
+          "meaning": "近的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My clothes fight me every morning, and they always win.",
+          "zh": "每天早上衣服都跟我打架，还老是它赢",
+          "cloze": "My ______ fight me every morning, and they always win."
+        },
+        {
+          "en": "My closet eats my clothes, so nothing fits me now.",
+          "zh": "衣柜把我的衣服吃了，我啥都穿不上",
+          "cloze": "My closet eats my ______, so nothing fits me now."
+        }
+      ],
+      "mnemonic": {
+        "tip": "clothes 结尾是 thes(读 /ðz/)像\"得瑟\"——穿着新衣服得瑟；它永远是复数，一件也叫 clothes"
+      },
+      "phrases": [
+        {
+          "en": "put on clothes",
+          "zh": "穿上衣服"
+        },
+        {
+          "en": "sports clothes",
+          "zh": "运动服"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "clothes 是复数名词(形式永远带 s)：These clothes are new. 不说 a clothes、two clothes；数衣服用 a suit of clothes(一套衣服)；与 cloth(布)拼写辨析"
+        },
+        {
+          "level": "senior",
+          "content": "clothes 作主语谓语用复数，clothing 则接单数谓语；in one's best clothes(穿着最好的衣服)；与 close(近的)拼写仅差两个字母，注意区分"
+        }
+      ]
+    },
+    {
+      "id": "breathe",
+      "word": "breathe",
+      "phonetic": {
+        "uk": "/briːð/",
+        "us": "/briːð/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "呼吸"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "breath",
+          "pos": "n.",
+          "meaning": "呼吸"
+        },
+        {
+          "word": "breadth",
+          "pos": "n.",
+          "meaning": "宽度"
+        },
+        {
+          "word": "breach",
+          "pos": "n.",
+          "meaning": "缺口"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I can't breathe when I see my test paper.",
+          "zh": "看到试卷我就喘不上气",
+          "cloze": "I can't ______ when I see my test paper."
+        },
+        {
+          "en": "Try to breathe slowly while Mom is driving.",
+          "zh": "妈妈开车时，记得慢慢深呼吸",
+          "cloze": "Try to ______ slowly while Mom is driving."
+        }
+      ],
+      "mnemonic": {
+        "tip": "breathe 结尾是 the(读 /ð/)——像呵出一口暖气；breath 结尾是 th(读 /θ/)，是名词那口\"气\"；动词长一截 e，因为呼气要用力把 e 吐出来"
+      },
+      "phrases": [
+        {
+          "en": "breathe deeply",
+          "zh": "深呼吸"
+        },
+        {
+          "en": "breathe fresh air",
+          "zh": "呼吸新鲜空气"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "breathed",
+          "label": "过去式"
+        },
+        {
+          "form": "breathes",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "breathe(动词，/briːð/)与 breath(名词，/breθ/)辨析：take a deep breath(深吸一口气，名词) vs breathe deeply(深呼吸，动词)；拼写口诀：动词 breathe 有 e 尾"
+        },
+        {
+          "level": "senior",
+          "content": "breathe 可引申\"透气、松口气\"：breathe a sigh of relief(松了一口气)，写作高频表达；breath 的固定短语 hold one's breath(屏住呼吸)、out of breath(上气不接下气)"
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "word": "breath",
+      "phonetic": {
+        "uk": "/breθ/",
+        "us": "/breθ/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "呼吸，气息"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "breathe",
+          "pos": "v.",
+          "meaning": "呼吸"
+        },
+        {
+          "word": "breadth",
+          "pos": "n.",
+          "meaning": "宽度"
+        },
+        {
+          "word": "breach",
+          "pos": "n.",
+          "meaning": "缺口"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Hold your breath: the birthday cake is coming.",
+          "zh": "屏住呼吸，生日蛋糕来了",
+          "cloze": "Hold your ______: the birthday cake is coming."
+        },
+        {
+          "en": "His breath smells like onions and old shoes.",
+          "zh": "他的口气闻起来像洋葱加旧鞋",
+          "cloze": "His ______ smells like onions and old shoes."
+        }
+      ],
+      "mnemonic": {
+        "tip": "breath 尾巴是 th(名)——一口气就是一件\"东西\"；breathe 尾巴是 the(动)——把气吐出来是动作"
+      },
+      "phrases": [
+        {
+          "en": "take a deep breath",
+          "zh": "深吸一口气"
+        },
+        {
+          "en": "hold one's breath",
+          "zh": "屏住呼吸"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "breaths",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "breath 是可数名词：take a breath(吸一口气)；与 breathe 词性辨析：breath 前有 a/the，breathe 在句中作谓语；易错：×take a deep breathe"
+        },
+        {
+          "level": "senior",
+          "content": "固定搭配 out of breath(喘不过气)、catch one's breath(缓口气)、save one's breath(别白费口舌)；与 breadth(宽度)仅差一个字母，bread + th"
+        }
+      ]
+    },
+    {
+      "id": "believe",
+      "word": "believe",
+      "phonetic": {
+        "uk": "/bɪˈliːv/",
+        "us": "/bɪˈliːv/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "相信"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "belief",
+          "pos": "n.",
+          "meaning": "信念"
+        },
+        {
+          "word": "relieve",
+          "pos": "v.",
+          "meaning": "缓解"
+        },
+        {
+          "word": "beloved",
+          "pos": "adj.",
+          "meaning": "心爱的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mom says she is twenty-five, and I believe her.",
+          "zh": "妈妈说她才二十五，我当然信",
+          "cloze": "Mom says she is twenty-five, and I ______ her."
+        },
+        {
+          "en": "Nobody believes my story about the flying turtle.",
+          "zh": "没人相信我那只飞天乌龟的故事",
+          "cloze": "Nobody ______ my story about the flying turtle."
+        }
+      ],
+      "mnemonic": {
+        "tip": "believe(相信)里藏着 lie(谎言)——可偏偏\"相信\"里有个 lie；巧记：believe 的 ie 和 friend 的 ie 一样，都是\"ie 不能反过来\"",
+        "roots": [
+          "be- 使",
+          "lieve = lief 乐意，信任"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "believe in",
+          "zh": "相信，信任"
+        },
+        {
+          "en": "believe it or not",
+          "zh": "信不信由你"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "believed",
+          "label": "过去式"
+        },
+        {
+          "form": "believes",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "believe 拼写易错：中间是 ie 不是 ei(×beleive)；believe(相信，动词)与 belief(信念，名词)词性辨析：I believe you. / my belief；believe in sb. 信任某人，believe sb. 相信某人的话"
+        },
+        {
+          "level": "senior",
+          "content": "believe 可用于否定转移：I don't believe he is right.(我不认为他是对的)；写作高频 It is widely believed that...(人们普遍认为)；believe me 作插入语表\"相信我\""
+        }
+      ]
+    },
+    {
+      "id": "belief",
+      "word": "belief",
+      "phonetic": {
+        "uk": "/bɪˈliːf/",
+        "us": "/bɪˈliːf/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "信念，信仰"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "believe",
+          "pos": "v.",
+          "meaning": "相信"
+        },
+        {
+          "word": "relieve",
+          "pos": "v.",
+          "meaning": "缓解"
+        },
+        {
+          "word": "beloved",
+          "pos": "adj.",
+          "meaning": "心爱的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My belief is firm: chocolate makes everything better.",
+          "zh": "我的信念很坚定：巧克力治百病",
+          "cloze": "My ______ is firm: chocolate makes everything better."
+        },
+        {
+          "en": "In my family, the belief is that cats rule.",
+          "zh": "我家的信仰就是：猫说了算",
+          "cloze": "In my family, the ______ is that cats rule."
+        }
+      ],
+      "mnemonic": {
+        "tip": "belief 是名词\"信念\"，结尾 f；believe 是动词\"相信\"，结尾 ve——动词要\"动\"起来所以 ve 活蹦乱跳，名词稳稳站着只要 f"
+      },
+      "phrases": [
+        {
+          "en": "beyond belief",
+          "zh": "难以置信"
+        },
+        {
+          "en": "a strong belief",
+          "zh": "坚定的信念"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "beliefs",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "belief(名词)/believe(动词)同源辨析：动词 believe 去 e 加 f 变名词 belief，复数 beliefs(直接加 s，×beleives)；固定搭配 beyond belief 难以置信"
+        },
+        {
+          "level": "senior",
+          "content": "belief 后接同位语从句解释信念内容：the belief that hard work pays off(努力会有回报的信念)；与 relief(缓解，名词)拼写对照：bel-ief / re-lief"
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "word": "choose",
+      "phonetic": {
+        "uk": "/tʃuːz/",
+        "us": "/tʃuːz/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "选择"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "choice",
+          "pos": "n.",
+          "meaning": "选择"
+        },
+        {
+          "word": "chose",
+          "pos": "v.",
+          "meaning": "选择（choose 的过去式）"
+        },
+        {
+          "word": "cheese",
+          "pos": "n.",
+          "meaning": "奶酪"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let the cat choose, because she is always right.",
+          "zh": "让猫来选吧，它从来不会错",
+          "cloze": "Let the cat ______, because she is always right."
+        },
+        {
+          "en": "I can't choose between pizza and more pizza.",
+          "zh": "我在披萨和更多披萨之间犹豫不决",
+          "cloze": "I can't ______ between pizza and more pizza."
+        }
+      ],
+      "mnemonic": {
+        "tip": "choose 的 oo 像两只眼睛挑花眼——选择；过去式 chose 只留一只眼 o，名词 choice 的 c 结尾像拍板\"咔\"一声定下"
+      },
+      "phrases": [
+        {
+          "en": "choose from",
+          "zh": "从…中挑选"
+        },
+        {
+          "en": "choose to do",
+          "zh": "选择做某事"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "chose",
+          "label": "过去式"
+        },
+        {
+          "form": "chosen",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "choose(动词原形)/chose(过去式)/choice(名词)三兄弟辨析：I choose it now. / I chose it yesterday. / It is my choice.；过去式 chose 读 /tʃəʊz/，只有一个 o"
+        },
+        {
+          "level": "senior",
+          "content": "choose 还有\"决定、宁愿\"义：choose to stay(决定留下)、cannot choose but do(只好做，文言色彩)；写作高频 have no choice but to do(别无选择只能做)"
+        }
+      ]
+    },
+    {
+      "id": "choice",
+      "word": "choice",
+      "phonetic": {
+        "uk": "/tʃɔɪs/",
+        "us": "/tʃɔɪs/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "选择"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "choose",
+          "pos": "v.",
+          "meaning": "选择"
+        },
+        {
+          "word": "chose",
+          "pos": "v.",
+          "meaning": "选择（choose 的过去式）"
+        },
+        {
+          "word": "voice",
+          "pos": "n.",
+          "meaning": "声音"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Between sleep and homework, sleep is my only choice.",
+          "zh": "睡觉和写作业之间，我只能选睡觉",
+          "cloze": "Between sleep and homework, sleep is my only ______."
+        },
+        {
+          "en": "Good choice! The dog picked the bigger bone.",
+          "zh": "选得好！狗挑走了更大的骨头",
+          "cloze": "Good ______! The dog picked the bigger bone."
+        }
+      ],
+      "mnemonic": {
+        "tip": "choice 以 ice 结尾——站在冰面上选路要果断，选错了就\"凉\"了；choose 的 oo 看花眼，choice 的 c 一下拍板"
+      },
+      "phrases": [
+        {
+          "en": "make a choice",
+          "zh": "做出选择"
+        },
+        {
+          "en": "have no choice but to do",
+          "zh": "别无选择只能做"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "choices",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "choice(名词)是 choose 的名词形式：make a choice = choose；a choice between A and B(A 与 B 之间的选择)；注意 choice 不是动词，×I choice it"
+        },
+        {
+          "level": "senior",
+          "content": "have no choice but to do sth.(除了做…别无选择)是高频句型，but 后接不定式；写作高级表达 a wide/great choice of(各种各样的选择)"
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "word": "form",
+      "phonetic": {
+        "uk": "/fɔːm/",
+        "us": "/fɔːrm/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "形式，表格"
+        },
+        {
+          "pos": "v.",
+          "meaning": "形成，组成"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "from",
+          "pos": "prep.",
+          "meaning": "来自"
+        },
+        {
+          "word": "former",
+          "pos": "adj.",
+          "meaning": "以前的"
+        },
+        {
+          "word": "forum",
+          "pos": "n.",
+          "meaning": "论坛"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please fill in this form with any silly answers.",
+          "zh": "这张表格填一下，答案瞎写也行",
+          "cloze": "Please fill in this ______ with any silly answers."
+        },
+        {
+          "en": "Five cats can form a very slow parade.",
+          "zh": "五只猫能组成一支超慢的游行队伍",
+          "cloze": "Five cats can ______ a very slow parade."
+        }
+      ],
+      "mnemonic": {
+        "tip": "form(形式/表格)把 o 放中间；from(来自)把 r 换位跑到前面——\"从\"(from)哪来，就填在哪张\"表格\"(form)里"
+      },
+      "phrases": [
+        {
+          "en": "fill in a form",
+          "zh": "填表格"
+        },
+        {
+          "en": "in the form of",
+          "zh": "以…的形式"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "forms",
+          "label": "复数/三单"
+        },
+        {
+          "form": "formed",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "form(表格，名词/形成，动词)与 from(来自，介词)拼写辨析：fill in the form(填表)，come from(来自)；take the form of(采取…的形式)为固定搭配"
+        },
+        {
+          "level": "senior",
+          "content": "form 作动词\"形成\"：form a habit(养成习惯)、form a team(组建团队)；in form(状态好，体育语境)；与 former(以前的)区分：the former(前者)"
+        }
+      ]
+    },
+    {
+      "id": "from",
+      "word": "from",
+      "phonetic": {
+        "uk": "/frɒm/",
+        "us": "/frʌm/"
+      },
+      "senses": [
+        {
+          "pos": "prep.",
+          "meaning": "来自"
+        },
+        {
+          "pos": "prep.",
+          "meaning": "从"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "form",
+          "pos": "n.",
+          "meaning": "形式，表格"
+        },
+        {
+          "word": "foam",
+          "pos": "n.",
+          "meaning": "泡沫"
+        },
+        {
+          "word": "frog",
+          "pos": "n.",
+          "meaning": "青蛙"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A letter came from my dog this morning.",
+          "zh": "今天早上收到一封狗寄来的信",
+          "cloze": "A letter came ______ my dog this morning."
+        },
+        {
+          "en": "I'm away from Monday to Friday, and my bed is lonely.",
+          "zh": "我周一到周五都不在，床好孤单",
+          "cloze": "I'm away ______ Monday to Friday, and my bed is lonely."
+        }
+      ],
+      "mnemonic": {
+        "tip": "from 的 r 在前面——\"从\"某处出发(r 像起跑的腿)；form 的 r 在中间像表格的横线"
+      },
+      "phrases": [
+        {
+          "en": "from...to...",
+          "zh": "从…到…"
+        },
+        {
+          "en": "be different from",
+          "zh": "与…不同"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "from 与 form 互换字母位置的拼写陷阱：Where are you from? 来自哪里；be from = come from；固定搭配 from now on(从现在起)、from door to door(挨家挨户)"
+        },
+        {
+          "level": "senior",
+          "content": "from 与 since 区辨：since 接时间点且常配完成时(I have lived here since 2010)，from 只表起点不涉及持续；far from(远非)：The test was far from easy.(考试远不容易)"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "word": "here",
+      "phonetic": {
+        "uk": "/hɪə(r)/",
+        "us": "/hɪr/"
+      },
+      "senses": [
+        {
+          "pos": "adv.",
+          "meaning": "这里"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "hear",
+          "pos": "v.",
+          "meaning": "听见"
+        },
+        {
+          "word": "hero",
+          "pos": "n.",
+          "meaning": "英雄"
+        },
+        {
+          "word": "there",
+          "pos": "adv.",
+          "meaning": "那里"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Wait! The pizza is here, under the dog.",
+          "zh": "等等！披萨在这儿，被狗压着",
+          "cloze": "Wait! The pizza is ______, under the dog."
+        },
+        {
+          "en": "I live here, and my mess lives with me.",
+          "zh": "我住这儿，我的乱也跟着我",
+          "cloze": "I live ______, and my mess lives with me."
+        }
+      ],
+      "mnemonic": {
+        "tip": "here(这里)是 hear(听见)倒过来的影子——站在\"这里\"(here)就能\"听见\"(hear)；here 中间的 e 像你站定的脚跟"
+      },
+      "phrases": [
+        {
+          "en": "here and there",
+          "zh": "到处"
+        },
+        {
+          "en": "over here",
+          "zh": "在这边"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "here(这里)与 there(那里)成对记忆；Here you are.(给你)、Here we are.(我们到了)为交际用语；here 开头的倒装句：Here comes the bus.(公共汽车来了)用陈述语序，不用 Here the bus comes"
+        },
+        {
+          "level": "senior",
+          "content": "here 引导的完全倒装：Here lies the hero.(英雄长眠于此)，文学性强；neither/nor/so + be 助词 + 主语的倒装也源于此(Here comes... / So do I)"
+        }
+      ]
+    },
+    {
+      "id": "hear",
+      "word": "hear",
+      "phonetic": {
+        "uk": "/hɪə(r)/",
+        "us": "/hɪr/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "听见"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "here",
+          "pos": "adv.",
+          "meaning": "这里"
+        },
+        {
+          "word": "heart",
+          "pos": "n.",
+          "meaning": "心脏"
+        },
+        {
+          "word": "heat",
+          "pos": "n.",
+          "meaning": "热量"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I can hear the fridge calling my name.",
+          "zh": "我听见冰箱在叫我的名字",
+          "cloze": "I can ______ the fridge calling my name."
+        },
+        {
+          "en": "Did you hear the cat laughing at us again?",
+          "zh": "你听见猫又在笑话我们了吗",
+          "cloze": "Did you ______ the cat laughing at us again?"
+        }
+      ],
+      "mnemonic": {
+        "tip": "hear(听见)里藏着 ear(耳朵)——用耳朵听；here(这里)里没有 ear，所以只是个地方"
+      },
+      "phrases": [
+        {
+          "en": "hear from",
+          "zh": "收到…的来信"
+        },
+        {
+          "en": "hear about",
+          "zh": "听说"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "heard",
+          "label": "过去式/过去分词"
+        },
+        {
+          "form": "hears",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "hear(听见结果)与 listen(听的动作)辨析：I listened carefully but heard nothing.(我仔细听但什么也没听见)；hear from sb. 收到某人来信(不是\"听见\")；过去式 heard /hɜːd/ 不规则"
+        },
+        {
+          "level": "senior",
+          "content": "hear sb. do(听见全过程)/hear sb. doing(听见正在做)：I heard her sing.(听见她唱了) / I heard her singing.(听见她正在唱)，被动语态中不定式还原 to：She was heard to sing"
+        }
+      ]
+    },
+    {
+      "id": "wear",
+      "word": "wear",
+      "phonetic": {
+        "uk": "/weə(r)/",
+        "us": "/wer/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "穿，戴"
+        },
+        {
+          "pos": "v.",
+          "meaning": "磨损，用旧"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "where",
+          "pos": "adv.",
+          "meaning": "哪里"
+        },
+        {
+          "word": "bear",
+          "pos": "v.",
+          "meaning": "忍受"
+        },
+        {
+          "word": "tear",
+          "pos": "n.",
+          "meaning": "眼泪"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dad likes to wear socks with his sandals.",
+          "zh": "爸爸爱穿凉鞋时配袜子",
+          "cloze": "Dad likes to ______ socks with his sandals."
+        },
+        {
+          "en": "I wear my lucky hat to every single test.",
+          "zh": "每次考试我都戴我的幸运帽",
+          "cloze": "I ______ my lucky hat to every single test."
+        }
+      ],
+      "mnemonic": {
+        "tip": "wear(穿)的发音像\"维尔\"——穿衣要\"围\"在身上；where(哪里)多一个 h，h 像衣架，挂在架子上问\"哪里\""
+      },
+      "phrases": [
+        {
+          "en": "wear out",
+          "zh": "穿破，磨损"
+        },
+        {
+          "en": "wear a smile",
+          "zh": "面带微笑"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "wore",
+          "label": "过去式"
+        },
+        {
+          "form": "worn",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "wear(穿着状态)与 put on(穿上动作)、dress(给…穿衣)辨析：She is wearing a red dress. / Put on your coat. / Dress yourself.；wear 过去式 wore /wɔː/，过去分词 worn"
+        },
+        {
+          "level": "senior",
+          "content": "wear 有\"磨损、留痕迹\"义：The stone steps were worn smooth.(石阶被磨得光滑)、wear one's hair long(留长发)；写作高频 wear and tear(损耗)"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "word": "where",
+      "phonetic": {
+        "uk": "/weə(r)/",
+        "us": "/wer/"
+      },
+      "senses": [
+        {
+          "pos": "adv.",
+          "meaning": "在哪里"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "wear",
+          "pos": "v.",
+          "meaning": "穿，戴"
+        },
+        {
+          "word": "there",
+          "pos": "adv.",
+          "meaning": "那里"
+        },
+        {
+          "word": "here",
+          "pos": "adv.",
+          "meaning": "这里"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Do you know where my other sock went?",
+          "zh": "你知道我另一只袜子去哪了吗",
+          "cloze": "Do you know ______ my other sock went?"
+        },
+        {
+          "en": "Guess where the cat hid my keys again?",
+          "zh": "猜猜猫又把我的钥匙藏哪了",
+          "cloze": "Guess ______ the cat hid my keys again?"
+        }
+      ],
+      "mnemonic": {
+        "tip": "where(哪里)比 wear(穿)多一个 h——h 像一个大问号挂在天上，问你\"哪里\"；there(那里)是把 h 换成 t，t 像指路的手指"
+      },
+      "phrases": [
+        {
+          "en": "where to go",
+          "zh": "去哪儿"
+        },
+        {
+          "en": "Where are you from?",
+          "zh": "你来自哪里？"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "where 引导特殊疑问句与宾语从句：Where do you live? / I don't know where he lives.(从句用陈述语序，×where does he live)；where 与 there/here 方位辨析"
+        },
+        {
+          "level": "senior",
+          "content": "where 引导定语从句表地点：This is the place where I grew up.(= at which)；where 引导的状语从句\"在…的地方\"：Where there is a will, there is a way.(有志者事竟成)"
+        }
+      ]
+    },
+    {
+      "id": "their",
+      "word": "their",
+      "phonetic": {
+        "uk": "/ðeə(r)/",
+        "us": "/ðer/"
+      },
+      "senses": [
+        {
+          "pos": "pron.",
+          "meaning": "他们的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "there",
+          "pos": "adv.",
+          "meaning": "那里"
+        },
+        {
+          "word": "these",
+          "pos": "pron.",
+          "meaning": "这些"
+        },
+        {
+          "word": "thief",
+          "pos": "n.",
+          "meaning": "小偷"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The cats think this whole house is their palace.",
+          "zh": "猫觉得这整栋房子是它们的宫殿",
+          "cloze": "The cats think this whole house is ______ palace."
+        },
+        {
+          "en": "The twins swapped their hats and fooled the teacher.",
+          "zh": "双胞胎互换帽子，骗过了老师",
+          "cloze": "The twins swapped ______ hats and fooled the teacher."
+        }
+      ],
+      "mnemonic": {
+        "tip": "their 里有 heir(继承人)——\"他们的\"财产留给继承人；there 里有 here(这里)——那里是相对的这里"
+      },
+      "phrases": [
+        {
+          "en": "their own",
+          "zh": "他们自己的"
+        },
+        {
+          "en": "their parents",
+          "zh": "他们的父母"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "their(他们的，形容词性物主代词)/there(那里)/they're(=they are)同音辨析：their book 他们的书 / over there 在那边 / They're students.；their 后必须接名词"
+        },
+        {
+          "level": "senior",
+          "content": "their 可作不定代词的\"性别中立\"所有格：Everyone should bring their own lunch.(每个人带自己的午餐)，现代英语广泛接受；写作中避免 their 指代单数先行词歧义"
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "word": "there",
+      "phonetic": {
+        "uk": "/ðeə(r)/",
+        "us": "/ðer/"
+      },
+      "senses": [
+        {
+          "pos": "adv.",
+          "meaning": "在那里"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "their",
+          "pos": "pron.",
+          "meaning": "他们的"
+        },
+        {
+          "word": "where",
+          "pos": "adv.",
+          "meaning": "哪里"
+        },
+        {
+          "word": "three",
+          "pos": "num.",
+          "meaning": "三"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Look there! A dog is riding a bicycle.",
+          "zh": "看那边！狗在骑自行车",
+          "cloze": "Look ______! A dog is riding a bicycle."
+        },
+        {
+          "en": "My pizza was there a second ago, I swear.",
+          "zh": "刚才披萨还在那儿，我发誓",
+          "cloze": "My pizza was ______ a second ago, I swear."
+        }
+      ],
+      "mnemonic": {
+        "tip": "there 里藏着 here——\"那里\"是离开\"这里\"的地方；their 里有 heir(继承人)，记住 i 和 e 的分工"
+      },
+      "phrases": [
+        {
+          "en": "over there",
+          "zh": "在那边"
+        },
+        {
+          "en": "there is / are",
+          "zh": "有"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "there be 句型的就近原则：There is a book and two pens.(动词与最近的名词一致)；There goes the bus.(倒装)；与 their/they're 同音辨析是中考易错拼写"
+        },
+        {
+          "level": "senior",
+          "content": "there 引导的存在句可与时态结合：There have been many changes.(已完成变化)；There is no doing...(不可能做…)：There is no knowing what will happen."
+        }
+      ]
+    },
+    {
+      "id": "sea",
+      "word": "sea",
+      "phonetic": {
+        "uk": "/siː/",
+        "us": "/siː/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "大海"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "see",
+          "pos": "v.",
+          "meaning": "看见"
+        },
+        {
+          "word": "seal",
+          "pos": "n.",
+          "meaning": "海豹"
+        },
+        {
+          "word": "seat",
+          "pos": "n.",
+          "meaning": "座位"
+        }
+      ],
+      "examples": [
+        {
+          "en": "At the sea, my sandwich attracted three brave birds.",
+          "zh": "海边，我的三明治引来三只勇鸟",
+          "cloze": "At the ______, my sandwich attracted three brave birds."
+        },
+        {
+          "en": "Grandpa says the sea is just a giant bathtub.",
+          "zh": "爷爷说大海就是个大澡盆",
+          "cloze": "Grandpa says the ______ is just a giant bathtub."
+        }
+      ],
+      "mnemonic": {
+        "tip": "sea(大海)和 see(看见)同音——站在海边\"看见\"(see)\"大海\"(sea)；seal(海豹)是海(sea)里挂着 l(小尾巴)的动物"
+      },
+      "phrases": [
+        {
+          "en": "by the sea",
+          "zh": "在海边"
+        },
+        {
+          "en": "go to sea",
+          "zh": "出海，当水手"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "seas",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "sea(大海)与 see(看见)同音异形；by the sea(在海边)与 by sea(乘船，走海路)仅差一个 the，意义完全不同：travel by sea 海路旅行"
+        },
+        {
+          "level": "senior",
+          "content": "a sea of(大量的)：a sea of faces(无数面孔)，修辞用法；the seas(海域)复数形式用于文学：the seven seas(七大洋)"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "word": "see",
+      "phonetic": {
+        "uk": "/siː/",
+        "us": "/siː/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "看见"
+        },
+        {
+          "pos": "v.",
+          "meaning": "明白，理解"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "sea",
+          "pos": "n.",
+          "meaning": "大海"
+        },
+        {
+          "word": "seem",
+          "pos": "v.",
+          "meaning": "似乎"
+        },
+        {
+          "word": "seed",
+          "pos": "n.",
+          "meaning": "种子"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Come see my hamster's amazing hat collection.",
+          "zh": "来看看我仓鼠的帽子大收藏",
+          "cloze": "Come ______ my hamster's amazing hat collection."
+        },
+        {
+          "en": "Now I see: the fridge ate my birthday cake.",
+          "zh": "我明白了：冰箱吃了我的生日蛋糕",
+          "cloze": "Now I ______: the fridge ate my birthday cake."
+        }
+      ],
+      "mnemonic": {
+        "tip": "see 和 sea 同音——\"看见\"(see)\"大海\"(sea)；seem(似乎)加了 m，像眯起眼(m)看不太清，所以只是\"似乎\""
+      },
+      "phrases": [
+        {
+          "en": "see sb. off",
+          "zh": "为某人送行"
+        },
+        {
+          "en": "You see.",
+          "zh": "你明白的。"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "saw",
+          "label": "过去式"
+        },
+        {
+          "form": "seen",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "see(看见，常与 can 连用表结果)与 look(看的动作)、watch(观看动态)辨析：Look at the blackboard. Can you see the words?；see sb. do/doing 结构与 hear 相同；过去式 saw /sɔː/"
+        },
+        {
+          "level": "senior",
+          "content": "see 有\"明白、送行\"熟词僻义：I see.(我明白了)、see sb. off(送行)；see to(负责处理)：I'll see to it.(我来处理)；I see it different. 在口语中替代 understand"
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "word": "week",
+      "phonetic": {
+        "uk": "/wiːk/",
+        "us": "/wiːk/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "星期，周"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "weak",
+          "pos": "adj.",
+          "meaning": "虚弱的"
+        },
+        {
+          "word": "weep",
+          "pos": "v.",
+          "meaning": "哭泣"
+        },
+        {
+          "word": "seek",
+          "pos": "v.",
+          "meaning": "寻找"
+        }
+      ],
+      "examples": [
+        {
+          "en": "One week of homework equals one hour of tears.",
+          "zh": "一周的作业等于一小时的眼泪",
+          "cloze": "One ______ of homework equals one hour of tears."
+        },
+        {
+          "en": "My diet lasted one week, which really means Monday.",
+          "zh": "我减肥坚持了一周，其实就是周一",
+          "cloze": "My diet lasted one ______, which really means Monday."
+        }
+      ],
+      "mnemonic": {
+        "tip": "week(星期)和 weak(虚弱的)同音——星期一早上人人都\"虚弱\"(weak)；week 里的 ee 像日历上并排的两天"
+      },
+      "phrases": [
+        {
+          "en": "last week",
+          "zh": "上周"
+        },
+        {
+          "en": "next week",
+          "zh": "下周"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "weeks",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "week(周)与 weak(虚弱的)同音异形；时间短语前介词省略：last week / this week / next week 前不加介词(×in last week)；every week 每周"
+        },
+        {
+          "level": "senior",
+          "content": "week in, week out(一周又一周)表持续；the week before last(上上周)；写作中 this week 可作时间状语置于句末，避免中式开头\"This week, I...\"的滥用"
+        }
+      ]
+    },
+    {
+      "id": "weak",
+      "word": "weak",
+      "phonetic": {
+        "uk": "/wiːk/",
+        "us": "/wiːk/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "虚弱的，弱的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "week",
+          "pos": "n.",
+          "meaning": "星期"
+        },
+        {
+          "word": "weep",
+          "pos": "v.",
+          "meaning": "哭泣"
+        },
+        {
+          "word": "wake",
+          "pos": "v.",
+          "meaning": "醒来"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I am weak before cake and strong after it.",
+          "zh": "蛋糕面前我没抵抗力，吃完就有力气",
+          "cloze": "I am ______ before cake and strong after it."
+        },
+        {
+          "en": "I felt weak with hunger until the pizza arrived.",
+          "zh": "我饿得发软，披萨一到就活了",
+          "cloze": "I felt ______ with hunger until the pizza arrived."
+        }
+      ],
+      "mnemonic": {
+        "tip": "weak(虚弱的)和 week(星期)同音——一周(week)下来人就虚弱(weak)了；weak 里的 ea 像叹气的一口气"
+      },
+      "phrases": [
+        {
+          "en": "weak point",
+          "zh": "弱点"
+        },
+        {
+          "en": "be weak in",
+          "zh": "在…方面薄弱"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "weaker",
+          "label": "比较级"
+        },
+        {
+          "form": "weakest",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "weak(虚弱的)与 week(星期)拼写辨析；be weak in / at(在…方面弱)：weak in math 数学薄弱；strong 为其反义词，注意 strong 比较级是 stronger 不是 ×more strong"
+        },
+        {
+          "level": "senior",
+          "content": "weak 还有\"无力、说服力差\"义：a weak argument(站不住脚的论点)；派生名词 weakness(弱点)、动词 weaken(削弱)；写作常用 the weak point of...(…的薄弱环节)"
+        }
+      ]
+    },
+    {
+      "id": "meat",
+      "word": "meat",
+      "phonetic": {
+        "uk": "/miːt/",
+        "us": "/miːt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "肉"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "meet",
+          "pos": "v.",
+          "meaning": "遇见"
+        },
+        {
+          "word": "meal",
+          "pos": "n.",
+          "meaning": "一餐"
+        },
+        {
+          "word": "meant",
+          "pos": "v.",
+          "meaning": "意思是（mean 的过去式）"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dog guards the meat like a tiny dragon.",
+          "zh": "狗像条小龙一样守着那块肉",
+          "cloze": "The dog guards the ______ like a tiny dragon."
+        },
+        {
+          "en": "My sandwich has no meat, only my hopes and dreams.",
+          "zh": "我的三明治没肉，只有我的梦想",
+          "cloze": "My sandwich has no ______, only my hopes and dreams."
+        }
+      ],
+      "mnemonic": {
+        "tip": "meat 里有 eat——\"肉\"(meat)是用来 eat(吃)的；meet 里的 ee 像两个人碰头\"遇见\""
+      },
+      "phrases": [
+        {
+          "en": "eat meat",
+          "zh": "吃肉"
+        },
+        {
+          "en": "meat and potatoes",
+          "zh": "家常便饭；朴实的人"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "meats",
+          "label": "复数（各种肉）"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "meat(肉)与 meet(遇见)同音异形：Nice to meet you. / a piece of meat；meat 通常不可数，表示\"各种肉类\"时可数：meats and vegetables"
+        },
+        {
+          "level": "senior",
+          "content": "meat 可引申\"实质、要点\"：the meat of the argument(论点的核心)；red meat(红肉)/white meat(白肉)是阅读常见分类词"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "word": "meet",
+      "phonetic": {
+        "uk": "/miːt/",
+        "us": "/miːt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "遇见"
+        },
+        {
+          "pos": "v.",
+          "meaning": "开会"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "meat",
+          "pos": "n.",
+          "meaning": "肉"
+        },
+        {
+          "word": "meal",
+          "pos": "n.",
+          "meaning": "一餐"
+        },
+        {
+          "word": "meant",
+          "pos": "v.",
+          "meaning": "意思是（mean 的过去式）"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Let's meet at the fridge in five minutes.",
+          "zh": "五分钟后我们在冰箱旁碰头",
+          "cloze": "Let's ______ at the fridge in five minutes."
+        },
+        {
+          "en": "Dad has a meeting with the sofa every Sunday.",
+          "zh": "爸爸每周日都要和沙发开会",
+          "cloze": "Dad has a ______ with the sofa every Sunday."
+        }
+      ],
+      "mnemonic": {
+        "tip": "meet 的 ee 像两个人面对面——遇见；meat 的 ea 里藏着 eat——吃肉"
+      },
+      "phrases": [
+        {
+          "en": "meet friends",
+          "zh": "见朋友"
+        },
+        {
+          "en": "meet one's needs",
+          "zh": "满足某人的需要"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "met",
+          "label": "过去式/过去分词"
+        },
+        {
+          "form": "meets",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "meet(遇见/开会)与 meat(肉)同音辨析；Nice to meet you.(初次见面)与 Nice to see you.(再次见面)语境不同；meet 过去式 met，双写 t"
+        },
+        {
+          "level": "senior",
+          "content": "meet 有\"满足、迎接、遭遇\"义：meet the requirements(满足要求)、meet one's eye(目光相遇)、meet with failure(遭遇失败)；meet with sb.(与某人会晤)偏正式"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "word": "right",
+      "phonetic": {
+        "uk": "/raɪt/",
+        "us": "/raɪt/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "正确的"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "右边的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "write",
+          "pos": "v.",
+          "meaning": "写"
+        },
+        {
+          "word": "bright",
+          "pos": "adj.",
+          "meaning": "明亮的"
+        },
+        {
+          "word": "might",
+          "pos": "v.",
+          "meaning": "可能"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Turn right at the fridge, then walk three steps.",
+          "zh": "到冰箱那儿右转，再走三步",
+          "cloze": "Turn ______ at the fridge, then walk three steps."
+        },
+        {
+          "en": "I was right: the dog really did eat it.",
+          "zh": "我说对了吧，真是狗吃的",
+          "cloze": "I was ______: the dog really did eat it."
+        }
+      ],
+      "mnemonic": {
+        "tip": "right 同音 write——\"写\"(write)\"对\"(right)了就得满分；right 的 g 不发音，像悄悄把答案盖住"
+      },
+      "phrases": [
+        {
+          "en": "right away",
+          "zh": "立刻，马上"
+        },
+        {
+          "en": "turn right",
+          "zh": "向右转"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "rights",
+          "label": "复数（权利）"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "right 的三重考法：①正确的(You are right.) ②右边的(turn right) ③权利(human rights)；与 write 同音：Please write the right answer.(请写下正确答案)一句话考两个"
+        },
+        {
+          "level": "senior",
+          "content": "right 还有\"正好、立刻\"副词义：right now(现在就)、right in the middle(正中间)；all right 与 that's right(那是对的)/That's all right.(没关系)辨析"
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "word": "write",
+      "phonetic": {
+        "uk": "/raɪt/",
+        "us": "/raɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "写"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "right",
+          "pos": "adj.",
+          "meaning": "正确的"
+        },
+        {
+          "word": "white",
+          "pos": "adj.",
+          "meaning": "白色的"
+        },
+        {
+          "word": "quite",
+          "pos": "adv.",
+          "meaning": "相当"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My dog learned to write his own name today.",
+          "zh": "我家狗今天学会了写自己的名字",
+          "cloze": "My dog learned to ______ his own name today."
+        },
+        {
+          "en": "I write one word a day and call it a diary.",
+          "zh": "我一天写一个词，就当写日记了",
+          "cloze": "I ______ one word a day and call it a diary."
+        }
+      ],
+      "mnemonic": {
+        "tip": "write(写)里藏着 w+rite，同音 right——写(write)对(right)答案；write 的 w 像一支鹅毛笔的笔尖"
+      },
+      "phrases": [
+        {
+          "en": "write down",
+          "zh": "写下，记下"
+        },
+        {
+          "en": "write to sb.",
+          "zh": "给某人写信"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "wrote",
+          "label": "过去式"
+        },
+        {
+          "form": "written",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "write(写)与 right(正确的/右边)同音辨析：write a letter 写信 / That's right. 没错；过去式 wrote，过去分词 written(双写 t)；write to sb. 不能丢介词 to"
+        },
+        {
+          "level": "senior",
+          "content": "write 还有\"写着、写信说\"义：The note writes \"Do not open.\"(纸条上写着)；writing(书写/写作)作名词不可数：a man of great writing skill"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "word": "night",
+      "phonetic": {
+        "uk": "/naɪt/",
+        "us": "/naɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "夜晚"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "light",
+          "pos": "n.",
+          "meaning": "光"
+        },
+        {
+          "word": "might",
+          "pos": "v.",
+          "meaning": "可能"
+        },
+        {
+          "word": "knight",
+          "pos": "n.",
+          "meaning": "骑士"
+        }
+      ],
+      "examples": [
+        {
+          "en": "At night, my cat holds meetings with the moon.",
+          "zh": "夜里我的猫和月亮开会",
+          "cloze": "At ______, my cat holds meetings with the moon."
+        },
+        {
+          "en": "Last night I slept like a happy potato.",
+          "zh": "昨晚我睡得像个快乐土豆",
+          "cloze": "Last ______ I slept like a happy potato."
+        }
+      ],
+      "mnemonic": {
+        "tip": "night 的 gh 不发音，只剩 n-i-t 的骨架——\"夜\"静得连字母都睡了；knight(骑士)开头多个 k，像骑着长矛(k 像长矛)"
+      },
+      "phrases": [
+        {
+          "en": "at night",
+          "zh": "在夜里"
+        },
+        {
+          "en": "good night",
+          "zh": "晚安"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "nights",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "night(夜晚)与 knight(骑士)同音异形，k 不发音；时间介词：at night(在夜里)、in the morning、on Friday night(具体某晚用 on)；good night 用于睡前道别"
+        },
+        {
+          "level": "senior",
+          "content": "night 引申\"黑暗时期\"：the night of tyranny(暴政的黑暗年代)；all night long(整夜)、night after night(一夜又一夜)用于文学描写"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "word": "light",
+      "phonetic": {
+        "uk": "/laɪt/",
+        "us": "/laɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "光，光线"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "轻的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "night",
+          "pos": "n.",
+          "meaning": "夜晚"
+        },
+        {
+          "word": "might",
+          "pos": "v.",
+          "meaning": "可能"
+        },
+        {
+          "word": "fight",
+          "pos": "n.",
+          "meaning": "战斗"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Turn on the light so the monster can read too.",
+          "zh": "开灯吧，也好让怪物一起看书",
+          "cloze": "Turn on the ______ so the monster can read too."
+        },
+        {
+          "en": "My backpack is light because I left the books at school.",
+          "zh": "我书包很轻，因为书都落在学校了",
+          "cloze": "My backpack is ______ because I left the books at school."
+        }
+      ],
+      "mnemonic": {
+        "tip": "light 一词两面——\"轻的\"(light)和\"光\"(light)都是它；night 前面多个 n 就黑了(n 像关灯的开关拨下来)"
+      },
+      "phrases": [
+        {
+          "en": "turn on the light",
+          "zh": "开灯"
+        },
+        {
+          "en": "light music",
+          "zh": "轻音乐"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "lighter",
+          "label": "比较级（更轻的）"
+        },
+        {
+          "form": "lit",
+          "label": "过去式/过去分词（点燃）"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "light 一词多义：n. 光(Turn on the light.) / adj. 轻的(a light bag)；与 heavy(重的)反义；in light of 这个短语初中不考但易混淆于 in the light of(在…光下)"
+        },
+        {
+          "level": "senior",
+          "content": "light 作动词\"点燃、照亮\"过去式 lit(也可 lighted)：a candle lit the room；throw light on(阐明，为…提供线索)是阅读高频引申义"
+        }
+      ]
+    },
+    {
+      "id": "wonder",
+      "word": "wonder",
+      "phonetic": {
+        "uk": "/ˈwʌndə(r)/",
+        "us": "/ˈwʌndər/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "想知道"
+        },
+        {
+          "pos": "n.",
+          "meaning": "奇迹，奇观"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "wander",
+          "pos": "v.",
+          "meaning": "漫步"
+        },
+        {
+          "word": "ponder",
+          "pos": "v.",
+          "meaning": "沉思"
+        },
+        {
+          "word": "yonder",
+          "pos": "adj.",
+          "meaning": "那边的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I wonder why my dog needs three beds.",
+          "zh": "真想知道狗为啥需要三张床",
+          "cloze": "I ______ why my dog needs three beds."
+        },
+        {
+          "en": "It is a wonder the cake survived the party.",
+          "zh": "蛋糕居然活过了派对，真是奇迹",
+          "cloze": "It is a ______ the cake survived the party."
+        }
+      ],
+      "mnemonic": {
+        "tip": "wonder(想知道)是问号在心里打转；wander(漫步)里有个 a 像迈开的腿——一个在想，一个在走"
+      },
+      "phrases": [
+        {
+          "en": "I wonder if...",
+          "zh": "我想知道是否…"
+        },
+        {
+          "en": "wonders of the world",
+          "zh": "世界奇迹"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "wondered",
+          "label": "过去式"
+        },
+        {
+          "form": "wonders",
+          "label": "复数/三单"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "wonder(想知道，动词)与 wander(漫步)拼写辨析：o 想、a 走；I wonder if/whether... 引导宾语从句表委婉提问；no wonder(难怪)：No wonder he is tired."
+        },
+        {
+          "level": "senior",
+          "content": "wonder 作名词\"奇迹、奇观\"：work wonders(创造奇迹)；It's no wonder that...(难怪…)；写作委婉提问：I wonder if you could help me.(比 Can you help 更礼貌)"
+        }
+      ]
+    },
+    {
+      "id": "wander",
+      "word": "wander",
+      "phonetic": {
+        "uk": "/ˈwɒndə(r)/",
+        "us": "/ˈwɑːndər/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "漫步，徘徊"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "wonder",
+          "pos": "v.",
+          "meaning": "想知道"
+        },
+        {
+          "word": "ponder",
+          "pos": "v.",
+          "meaning": "沉思"
+        },
+        {
+          "word": "yonder",
+          "pos": "adj.",
+          "meaning": "那边的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My socks wander off every night without any reason.",
+          "zh": "我的袜子每晚都自己溜走",
+          "cloze": "My socks ______ off every night without any reason."
+        },
+        {
+          "en": "Let's wander around the mall and count the dogs.",
+          "zh": "咱们在商场里闲逛数狗吧",
+          "cloze": "Let's ______ around the mall and count the dogs."
+        }
+      ],
+      "mnemonic": {
+        "tip": "wander 里有个 a 像迈开的腿——漫步；wonder 里是 o 像张圆的嘴发\"哦？\"——想知道"
+      },
+      "phrases": [
+        {
+          "en": "wander through",
+          "zh": "漫步穿过"
+        },
+        {
+          "en": "wander off",
+          "zh": "走失，离开正道"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "wandered",
+          "label": "过去式"
+        },
+        {
+          "form": "wanders",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "wander(漫步)与 wonder(想知道)一字之差：a 漫步、o 想；wander off 表\"走失、偏离\"：The child wandered off in the crowd.(孩子在人群中走失)"
+        },
+        {
+          "level": "senior",
+          "content": "wander 可引申\"走神、离题\"：My mind wandered during the lecture.(我听课走神了)、wander from the point(离题)；wanderer(漫游者)为派生名词"
+        }
+      ]
+    },
+    {
+      "id": "angel",
+      "word": "angel",
+      "phonetic": {
+        "uk": "/ˈeɪndʒəl/",
+        "us": "/ˈeɪndʒəl/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "天使"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "angle",
+          "pos": "n.",
+          "meaning": "角度"
+        },
+        {
+          "word": "anger",
+          "pos": "n.",
+          "meaning": "愤怒"
+        },
+        {
+          "word": "ankle",
+          "pos": "n.",
+          "meaning": "脚踝"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My little sister is an angel when she is asleep.",
+          "zh": "妹妹睡着的时候就是个小天使",
+          "cloze": "My little sister is an ______ when she is asleep."
+        },
+        {
+          "en": "An angel left cookies on my desk overnight.",
+          "zh": "天使连夜在我桌上留了饼干",
+          "cloze": "An ______ left cookies on my desk overnight."
+        }
+      ],
+      "mnemonic": {
+        "tip": "angel(天使)的 ge 像\"歌\"——天使唱歌好听；angle(角度)的 g 像量角器的弯钩"
+      },
+      "phrases": [
+        {
+          "en": "guardian angel",
+          "zh": "守护天使"
+        },
+        {
+          "en": "an angel in disguise",
+          "zh": "伪装的天使，好人"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "angels",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "angel(天使，/ˈeɪndʒəl/)与 angle(角度，/ˈæŋɡəl/)拼写发音双辨析：angel 的 a 发 /eɪ/，angle 的 a 发 /æ/；短语 an angel 用 an"
+        },
+        {
+          "level": "senior",
+          "content": "angel 引申\"大好人\"：You are an angel!(你真是个大好人)；angel investor(天使投资人)是阅读常见搭配；与 anger(愤怒)仅差一个字母"
+        }
+      ]
+    },
+    {
+      "id": "angle",
+      "word": "angle",
+      "phonetic": {
+        "uk": "/ˈæŋɡəl/",
+        "us": "/ˈæŋɡəl/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "角度，角"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "angel",
+          "pos": "n.",
+          "meaning": "天使"
+        },
+        {
+          "word": "anger",
+          "pos": "n.",
+          "meaning": "愤怒"
+        },
+        {
+          "word": "ankle",
+          "pos": "n.",
+          "meaning": "脚踝"
+        }
+      ],
+      "examples": [
+        {
+          "en": "From this angle, my hamster looks like a little lion.",
+          "zh": "这个角度看，仓鼠像头小狮子",
+          "cloze": "From this ______, my hamster looks like a little lion."
+        },
+        {
+          "en": "A triangle has three angles and zero excuses.",
+          "zh": "三角形有三个角，而且从不找借口",
+          "cloze": "A triangle has three ______ and zero excuses."
+        }
+      ],
+      "mnemonic": {
+        "tip": "angle(角度)里有 ang(像量角器的弯钩)；angel(天使)里有 gel(果冻)——天使给你发果冻"
+      },
+      "phrases": [
+        {
+          "en": "a right angle",
+          "zh": "直角"
+        },
+        {
+          "en": "from a different angle",
+          "zh": "从不同的角度"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "angles",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "angle(角度)与 angel(天使)拼写辨析；数学术语：a right angle 直角(90°)、an acute angle 锐角；triangle(三角形)由 tri+angle 构成"
+        },
+        {
+          "level": "senior",
+          "content": "angle 引申\"角度、立场\"：look at the issue from all angles(从各个角度看问题)；an angle on the news(新闻的切入角度)，新闻英语高频"
+        }
+      ]
+    },
+    {
+      "id": "through",
+      "word": "through",
+      "phonetic": {
+        "uk": "/θruː/",
+        "us": "/θruː/"
+      },
+      "senses": [
+        {
+          "pos": "prep.",
+          "meaning": "穿过，通过"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "though",
+          "pos": "conj.",
+          "meaning": "虽然"
+        },
+        {
+          "word": "thought",
+          "pos": "n.",
+          "meaning": "想法"
+        },
+        {
+          "word": "thorough",
+          "pos": "adj.",
+          "meaning": "彻底的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The pizza went through the oven and into my heart.",
+          "zh": "披萨穿过烤炉，走进了我心里",
+          "cloze": "The pizza went ______ the oven and into my heart."
+        },
+        {
+          "en": "Rain fell through the roof onto my homework.",
+          "zh": "雨从屋顶漏下来，浇在我的作业上",
+          "cloze": "Rain fell ______ the roof onto my homework."
+        }
+      ],
+      "mnemonic": {
+        "tip": "through 的 ou 读 /uː/——一路\"穿\"过去，顺畅得像滑滑梯；though 只是\"虽然\"，读 /ðəʊ/，后面还拖着半个音"
+      },
+      "phrases": [
+        {
+          "en": "go through",
+          "zh": "穿过；经历"
+        },
+        {
+          "en": "all through",
+          "zh": "自始至终"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "through(穿过，介词)与 though(虽然，连词)、thought(想法)拼写辨析；go through the forest(穿过森林)；be through with(完成/断绝)初识即可"
+        },
+        {
+          "level": "senior",
+          "content": "through 还有\"自始至终、接通\"义：all through the night(整夜)、put me through to...(帮我接通…)；be through with sth.(完成/厌倦)是熟词僻义高频考"
+        }
+      ]
+    },
+    {
+      "id": "though",
+      "word": "though",
+      "phonetic": {
+        "uk": "/ðəʊ/",
+        "us": "/ðoʊ/"
+      },
+      "senses": [
+        {
+          "pos": "conj.",
+          "meaning": "虽然，尽管"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "through",
+          "pos": "prep.",
+          "meaning": "穿过"
+        },
+        {
+          "word": "thought",
+          "pos": "n.",
+          "meaning": "想法"
+        },
+        {
+          "word": "cough",
+          "pos": "v.",
+          "meaning": "咳嗽"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I love summer, though the mosquitoes love me more.",
+          "zh": "我爱夏天，虽然蚊子更爱我",
+          "cloze": "I love summer, ______ the mosquitoes love me more."
+        },
+        {
+          "en": "He smiled, though his dog had eaten the homework.",
+          "zh": "他还笑着，虽然狗把作业吃了",
+          "cloze": "He smiled, ______ his dog had eaten the homework."
+        }
+      ],
+      "mnemonic": {
+        "tip": "though 结尾的 gh 不发音，只剩 /ðəʊ/——\"虽然\"话只说一半；through 的 gh 也不发音，但要一路穿过去 /θruː/"
+      },
+      "phrases": [
+        {
+          "en": "even though",
+          "zh": "即使，虽然"
+        },
+        {
+          "en": "as though",
+          "zh": "好像，仿佛"
+        }
+      ],
+      "inflections": [],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "though(虽然)不能与 but 连用：×Although/Though he is tired, but he works hard. 二选一；though 与 although 同义，though 可放句末表\"不过\"：It's hard work. I enjoy it though."
+        },
+        {
+          "level": "senior",
+          "content": "though 作副词放句末表\"然而\"(比 however 口语)；even though(即使)语气强于 though；as though = as if(好像)：He talks as though he knew everything."
+        }
+      ]
+    },
+    {
+      "id": "thought",
+      "word": "thought",
+      "phonetic": {
+        "uk": "/θɔːt/",
+        "us": "/θɔːt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "想法，主意"
+        },
+        {
+          "pos": "n.",
+          "meaning": "思考，思想"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "through",
+          "pos": "prep.",
+          "meaning": "穿过"
+        },
+        {
+          "word": "though",
+          "pos": "conj.",
+          "meaning": "虽然"
+        },
+        {
+          "word": "taught",
+          "pos": "v.",
+          "meaning": "教（teach 的过去式）"
+        }
+      ],
+      "examples": [
+        {
+          "en": "A crazy thought hit me: can pizza count as a vegetable?",
+          "zh": "怪念头闪过：披萨能算蔬菜吗？",
+          "cloze": "A crazy ______ hit me: can pizza count as a vegetable?"
+        },
+        {
+          "en": "Dad's only thought all day is his broken coffee machine.",
+          "zh": "老爸整天只想他那台坏咖啡机。",
+          "cloze": "Dad's only ______ all day is his broken coffee machine."
+        }
+      ],
+      "mnemonic": {
+        "tip": "think(思考)的过去式和名词形式：想过之后冒出来的就是想法",
+        "roots": [
+          "think 思考"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "deep in thought",
+          "zh": "陷入沉思"
+        },
+        {
+          "en": "without a second thought",
+          "zh": "不假思索"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "thoughts",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：thought 中间是 ought，与 through(穿过)/though(虽然)只有首字母之差；think 的过去式也是 thought，一词两用"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：the thought of (doing) sth 表示'一想到……'，如 The thought of the exam kept him awake.；after careful thought 经过深思熟虑"
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "word": "brave",
+      "phonetic": {
+        "uk": "/breɪv/",
+        "us": "/breɪv/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "勇敢的"
+        },
+        {
+          "pos": "v.",
+          "meaning": "勇敢面对，冒着"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "grave",
+          "pos": "n.",
+          "meaning": "坟墓"
+        },
+        {
+          "word": "crave",
+          "pos": "v.",
+          "meaning": "渴望"
+        },
+        {
+          "word": "brake",
+          "pos": "n.",
+          "meaning": "刹车"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The brave mouse chased the cat up the tree.",
+          "zh": "勇敢的小老鼠把猫追上了树。",
+          "cloze": "The ______ mouse chased the cat up the tree."
+        },
+        {
+          "en": "Be brave: the dentist only has tiny tools and bad jokes.",
+          "zh": "勇敢点：牙医只有小工具和冷笑话。",
+          "cloze": "Be ______: the dentist only has tiny tools and bad jokes."
+        }
+      ],
+      "mnemonic": {
+        "tip": "和 grave(坟墓)对着记：勇敢(brave)的人敢在坟墓(grave)旁边扎营"
+      },
+      "phrases": [
+        {
+          "en": "as brave as a lion",
+          "zh": "像狮子一样勇敢"
+        },
+        {
+          "en": "brave the wind and rain",
+          "zh": "顶风冒雨，风雨无阻"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "braver",
+          "label": "比较级"
+        },
+        {
+          "form": "bravest",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：be brave enough to do sth 有足够的勇气做某事；词义辨析：brave(勇敢的，形容词) / bravery(勇气，名词) / courage(勇气，名词)"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：brave 作动词表示'冒着、勇敢面对'，如 brave the storm 冒着风暴，比 face the storm 更生动，读后续写加分表达"
+        }
+      ]
+    },
+    {
+      "id": "grave",
+      "word": "grave",
+      "phonetic": {
+        "uk": "/ɡreɪv/",
+        "us": "/ɡreɪv/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "坟墓"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "严重的，严肃的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "brave",
+          "pos": "adj.",
+          "meaning": "勇敢的"
+        },
+        {
+          "word": "crave",
+          "pos": "v.",
+          "meaning": "渴望"
+        },
+        {
+          "word": "grace",
+          "pos": "n.",
+          "meaning": "优雅"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The ghost left flowers on his own grave every Tuesday.",
+          "zh": "鬼魂每周二都去自己的坟墓送花。",
+          "cloze": "The ghost left flowers on his own ______ every Tuesday."
+        },
+        {
+          "en": "A cat sleeps on the grave and refuses to move.",
+          "zh": "一只猫睡在坟墓上，死活不肯挪。",
+          "cloze": "A cat sleeps on the ______ and refuses to move."
+        }
+      ],
+      "mnemonic": {
+        "tip": "brave(勇敢)换掉首字母变 grave：勇敢的人不怕坟墓"
+      },
+      "phrases": [
+        {
+          "en": "dig one's own grave",
+          "zh": "自掘坟墓"
+        },
+        {
+          "en": "from the cradle to the grave",
+          "zh": "从摇篮到坟墓，一生"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "graves",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：grave(坟墓)与 brave(勇敢的)仅首字母不同；'挖墓'用 dig a grave，'埋葬'用 bury"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：grave 作形容词意为'严重的、严肃的'，如 grave danger(严重危险)、a grave voice(低沉严肃的声音)，阅读中常考"
+        }
+      ]
+    },
+    {
+      "id": "island",
+      "word": "island",
+      "phonetic": {
+        "uk": "/ˈaɪlənd/",
+        "us": "/ˈaɪlənd/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "岛，岛屿"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "Iceland",
+          "pos": "n.",
+          "meaning": "冰岛"
+        },
+        {
+          "word": "Ireland",
+          "pos": "n.",
+          "meaning": "爱尔兰"
+        },
+        {
+          "word": "inland",
+          "pos": "adj.",
+          "meaning": "内陆的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "We found an island where the crabs wear tiny hats.",
+          "zh": "我们发现一座岛，螃蟹都戴小帽子。",
+          "cloze": "We found an ______ where the crabs wear tiny hats."
+        },
+        {
+          "en": "On this island, the seagulls run the only restaurant.",
+          "zh": "这座岛上，海鸥经营唯一的餐厅。",
+          "cloze": "On this ______, the seagulls run the only restaurant."
+        }
+      ],
+      "mnemonic": {
+        "tip": "is(是)+land(陆地)→海里的一块陆地→岛；注意 s 不发音但必须写",
+        "roots": [
+          "is- = is 是",
+          "land 陆地"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "a desert island",
+          "zh": "荒岛"
+        },
+        {
+          "en": "on a lonely island",
+          "zh": "在孤岛上"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "islands",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：island 的 s 不发音，但拼写不能省，勿写成 iland；'岛民'是 islander"
+        },
+        {
+          "level": "senior",
+          "content": "词义辨析：island(普通岛屿) / Iceland(冰岛，国家) / Ireland(爱尔兰，国家)；a desert island 中 desert 是定语'荒芜的'，不是'甜点'(dessert)"
+        }
+      ]
+    },
+    {
+      "id": "fever",
+      "word": "fever",
+      "phonetic": {
+        "uk": "/ˈfiːvə(r)/",
+        "us": "/ˈfiːvər/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "发烧，发热"
+        },
+        {
+          "pos": "n.",
+          "meaning": "狂热，激动不安"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "fiber",
+          "pos": "n.",
+          "meaning": "纤维"
+        },
+        {
+          "word": "lever",
+          "pos": "n.",
+          "meaning": "杠杆"
+        },
+        {
+          "word": "fewer",
+          "pos": "adj.",
+          "meaning": "更少的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My fever is so high that the thermometer asked for a break.",
+          "zh": "我烧得太狠，温度计都要求休息。",
+          "cloze": "My ______ is so high that the thermometer asked for a break."
+        },
+        {
+          "en": "He had a fever and tried to eat soup with a fork.",
+          "zh": "他发烧烧糊涂，用叉子喝汤。",
+          "cloze": "He had a ______ and tried to eat soup with a fork."
+        }
+      ],
+      "mnemonic": {
+        "tip": "谐音'发热'→fever；f+ever(永远)→烧起来永远不退"
+      },
+      "phrases": [
+        {
+          "en": "have a fever",
+          "zh": "发烧"
+        },
+        {
+          "en": "fever pitch",
+          "zh": "狂热，白热化"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "fevers",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：have/get a fever 发烧；辨析 fever 与 temperature：量体温是 take one's temperature，说发烧用 have a fever，不能说 have temperature"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：fever 表示'狂热'，如 gold fever(淘金热)、at fever pitch(情绪到达顶点)；读后续写中可描写比赛或人群的沸腾氛围"
+        }
+      ]
+    },
+    {
+      "id": "hunger",
+      "word": "hunger",
+      "phonetic": {
+        "uk": "/ˈhʌŋɡə(r)/",
+        "us": "/ˈhʌŋɡər/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "饥饿"
+        },
+        {
+          "pos": "n.",
+          "meaning": "渴望，渴求"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "hungry",
+          "pos": "adj.",
+          "meaning": "饥饿的"
+        },
+        {
+          "word": "hanger",
+          "pos": "n.",
+          "meaning": "衣架"
+        },
+        {
+          "word": "anger",
+          "pos": "n.",
+          "meaning": "愤怒"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My hunger ate my homework, and the dog got the blame.",
+          "zh": "饥饿吃掉我的作业，狗又背锅。",
+          "cloze": "My ______ ate my homework, and the dog got the blame."
+        },
+        {
+          "en": "His hunger for cake made him run faster than the wind.",
+          "zh": "对蛋糕的渴望让他跑得比风快。",
+          "cloze": "His ______ for cake made him run faster than the wind."
+        }
+      ],
+      "mnemonic": {
+        "tip": "hungry(饥饿的)去掉 y 变名词 hunger；和 hanger(衣架)只差一个字母：饿得想啃衣架",
+        "roots": [
+          "hung- 饥饿相关词干"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "hunger for knowledge",
+          "zh": "对知识的渴求"
+        },
+        {
+          "en": "die of hunger",
+          "zh": "饿死"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "hungers",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：hunger(饥饿，名词) / hungry(饥饿的，形容词)；'感到饿'说 be hungry 或 feel hunger，系动词后必须用形容词 hungry"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：hunger 还表示'渴望'，a hunger for sth / hunger to do sth，写作中可替换 want，如 a hunger for success 对成功的渴望"
+        }
+      ]
+    },
+    {
+      "id": "hungry",
+      "word": "hungry",
+      "phonetic": {
+        "uk": "/ˈhʌŋɡri/",
+        "us": "/ˈhʌŋɡri/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "饥饿的"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "渴望的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "hunger",
+          "pos": "n.",
+          "meaning": "饥饿"
+        },
+        {
+          "word": "hanger",
+          "pos": "n.",
+          "meaning": "衣架"
+        },
+        {
+          "word": "anger",
+          "pos": "n.",
+          "meaning": "愤怒"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The hungry bear opened the fridge and read every label twice.",
+          "zh": "饿熊打开冰箱，把标签读了两遍。",
+          "cloze": "The ______ bear opened the fridge and read every label twice."
+        },
+        {
+          "en": "I am so hungry that my stomach plays loud music.",
+          "zh": "我饿得肚子在开演唱会。",
+          "cloze": "I am so ______ that my stomach plays loud music."
+        }
+      ],
+      "mnemonic": {
+        "tip": "hunger(饥饿)的形容词形式：词干 hung + ry 结尾"
+      },
+      "phrases": [
+        {
+          "en": "be hungry for",
+          "zh": "渴望得到"
+        },
+        {
+          "en": "go hungry",
+          "zh": "挨饿"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "hungrier",
+          "label": "比较级"
+        },
+        {
+          "form": "hungriest",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：be hungry / go hungry / feel hungry；易混拼写：hungry(饥饿的) 与 hanger(衣架)，一个有 d 一个没有"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：be hungry for sth 渴望某物，如 hungry for knowledge 渴望知识，可替代 eager for，更形象"
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "word": "garden",
+      "phonetic": {
+        "uk": "/ˈɡɑːdn/",
+        "us": "/ˈɡɑːrdn/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "花园，菜园"
+        },
+        {
+          "pos": "v.",
+          "meaning": "做园艺，种植花木"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "golden",
+          "pos": "adj.",
+          "meaning": "金色的"
+        },
+        {
+          "word": "guard",
+          "pos": "n.",
+          "meaning": "守卫"
+        },
+        {
+          "word": "pardon",
+          "pos": "v.",
+          "meaning": "原谅"
+        }
+      ],
+      "examples": [
+        {
+          "en": "In our garden, the tomatoes wear sunglasses in summer.",
+          "zh": "我们花园的番茄夏天都戴墨镜。",
+          "cloze": "In our ______, the tomatoes wear sunglasses in summer."
+        },
+        {
+          "en": "Grandpa talks to his garden; the carrots answer back.",
+          "zh": "爷爷跟菜园聊天，胡萝卜还会搭腔。",
+          "cloze": "Grandpa talks to his ______; the carrots answer back."
+        }
+      ],
+      "mnemonic": {
+        "tip": "和 golden(金色的)一起记：花园(garden)里开着金色的(golden)花"
+      },
+      "phrases": [
+        {
+          "en": "in the garden",
+          "zh": "在花园里"
+        },
+        {
+          "en": "a garden party",
+          "zh": "花园派对"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "gardens",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：garden 中间是 gar，勿写成 golden 或 garden 漏掉 d；相关词 gardener(园丁)、gardening(园艺)"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：garden 作动词表示'从事园艺'，如 She gardens every weekend.；garden 还可指'菜园'，如 vegetable garden"
+        }
+      ]
+    },
+    {
+      "id": "golden",
+      "word": "golden",
+      "phonetic": {
+        "uk": "/ˈɡəʊldən/",
+        "us": "/ˈɡoʊldən/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "金色的，黄金的"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "宝贵的，极好的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "garden",
+          "pos": "n.",
+          "meaning": "花园"
+        },
+        {
+          "word": "wooden",
+          "pos": "adj.",
+          "meaning": "木制的"
+        },
+        {
+          "word": "goldfish",
+          "pos": "n.",
+          "meaning": "金鱼"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The golden dog shines brighter than my mom's new earrings.",
+          "zh": "金毛狗比我妈的新耳环还闪。",
+          "cloze": "The ______ dog shines brighter than my mom's new earrings."
+        },
+        {
+          "en": "Grandpa found a golden egg, but it was just a tennis ball.",
+          "zh": "爷爷捡到金蛋，其实是个网球。",
+          "cloze": "Grandpa found a ______ egg, but it was just a tennis ball."
+        }
+      ],
+      "mnemonic": {
+        "tip": "gold(黄金)+en(形容词后缀)→金色的；wooden(木制的)也是同款构词",
+        "roots": [
+          "gold 黄金",
+          "-en 形容词后缀"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "golden age",
+          "zh": "黄金时代"
+        },
+        {
+          "en": "a golden opportunity",
+          "zh": "千载难逢的机会"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "more golden",
+          "label": "比较级"
+        },
+        {
+          "form": "most golden",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：golden(金色的，形容词) / gold(黄金，名词；金的，形容词)：金戒指说 gold ring 或 golden ring 都行，但'黄金时代'固定说 golden age"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：a golden opportunity / golden age / golden memories，golden 在英语中常引申'宝贵的、美好的'，作文中比 good 高级"
+        }
+      ]
+    },
+    {
+      "id": "import",
+      "word": "import",
+      "phonetic": {
+        "uk": "/ɪmˈpɔːt/",
+        "us": "/ɪmˈpɔːrt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "进口，输入"
+        },
+        {
+          "pos": "n.",
+          "meaning": "进口商品，进口"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "export",
+          "pos": "v.",
+          "meaning": "出口"
+        },
+        {
+          "word": "report",
+          "pos": "n.",
+          "meaning": "报告"
+        },
+        {
+          "word": "support",
+          "pos": "v.",
+          "meaning": "支持"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This shop imports tea from the moon on Tuesdays.",
+          "zh": "这家店每周二从月球进口茶叶。",
+          "cloze": "This shop ______ tea from the moon on Tuesdays."
+        },
+        {
+          "en": "We import bananas from a land where monkeys deliver the mail.",
+          "zh": "我们从猴子当邮差的国家进口香蕉。",
+          "cloze": "We ______ bananas from a land where monkeys deliver the mail."
+        }
+      ],
+      "mnemonic": {
+        "tip": "im-(向内)+port(港口)→运进港口→进口；export 是 ex-(向外)+port",
+        "roots": [
+          "im- 向内",
+          "port 港口，运送"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "import goods",
+          "zh": "进口商品"
+        },
+        {
+          "en": "import from",
+          "zh": "从……进口"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "imports",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "imported",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：import(进口) / export(出口)：im- 进、ex- 出，成对记忆；读音注意重音，动词重音在后 /ɪmˈpɔːt/"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：import 还表示'重要性、含义'，如 a matter of great import(重大事件)，名词重音在前 /ˈɪmpɔːt/；写作中可用于说明文讨论进出口贸易"
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "word": "export",
+      "phonetic": {
+        "uk": "/ɪkˈspɔːt/",
+        "us": "/ɪkˈspɔːrt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "出口，输出"
+        },
+        {
+          "pos": "n.",
+          "meaning": "出口商品，出口"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "import",
+          "pos": "v.",
+          "meaning": "进口"
+        },
+        {
+          "word": "report",
+          "pos": "n.",
+          "meaning": "报告"
+        },
+        {
+          "word": "expose",
+          "pos": "v.",
+          "meaning": "揭露"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our town exports snowmen to hot countries every summer.",
+          "zh": "我们镇年年夏天向热带国家出口雪人。",
+          "cloze": "Our town ______ snowmen to hot countries every summer."
+        },
+        {
+          "en": "The farm exports milk, cookies, and one very rude goat.",
+          "zh": "农场出口牛奶、饼干和一只很凶的山羊。",
+          "cloze": "The farm ______ milk, cookies, and one very rude goat."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ex-(向外)+port(港口)→运出港口→出口；与 import(进口)成对记",
+        "roots": [
+          "ex- 向外",
+          "port 港口，运送"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "export to",
+          "zh": "出口到……"
+        },
+        {
+          "en": "export goods",
+          "zh": "出口商品"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "exports",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "exported",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：export(出口) / import(进口) / expose(揭露)：词根 port 表'运送'，ex- 出、im- 进；拼写勿混 expose"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：名词 export 重音在前 /ˈekspɔːt/，动词重音在后 /ɪkˈspɔːt/；说明文常考 import/export trade 进出口贸易"
+        }
+      ]
+    },
+    {
+      "id": "express",
+      "word": "express",
+      "phonetic": {
+        "uk": "/ɪkˈspres/",
+        "us": "/ɪkˈspres/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "表达，表示"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "快速的，快递的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "expect",
+          "pos": "v.",
+          "meaning": "期待"
+        },
+        {
+          "word": "expert",
+          "pos": "n.",
+          "meaning": "专家"
+        },
+        {
+          "word": "expire",
+          "pos": "v.",
+          "meaning": "到期"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The dog tried to express love with muddy paws on dad's coat.",
+          "zh": "狗用脏爪子在老爸大衣上表达爱。",
+          "cloze": "The dog tried to ______ love with muddy paws on dad's coat."
+        },
+        {
+          "en": "He took the express train and left every boring town behind.",
+          "zh": "他坐上快车，把无聊小镇全甩了。",
+          "cloze": "He took the ______ train and left every boring town behind."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ex-(向外)+press(压)→把心里的话压出来→表达",
+        "roots": [
+          "ex- 向外",
+          "press 压，挤压"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "express oneself",
+          "zh": "表达自己的想法"
+        },
+        {
+          "en": "express train",
+          "zh": "快车，特快列车"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "expresses",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "expressed",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：express(表达) / expect(期待) / expert(专家) 三个 ex- 开头的词拼写易混；express one's thanks 表示感谢"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：express 作形容词表示'快速的、特快的'，如 express train 快车、express delivery 快递；写作中 express gratitude/thanks 是高级表达"
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "word": "expert",
+      "phonetic": {
+        "uk": "/ˈekspɜːt/",
+        "us": "/ˈekspɜːrt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "专家，能手"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "熟练的，内行的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "expect",
+          "pos": "v.",
+          "meaning": "期待"
+        },
+        {
+          "word": "except",
+          "pos": "prep.",
+          "meaning": "除了"
+        },
+        {
+          "word": "export",
+          "pos": "v.",
+          "meaning": "出口"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My cat is an expert at opening doors and blaming the wind.",
+          "zh": "我家猫是开门专家，还赖给风。",
+          "cloze": "My cat is an ______ at opening doors and blaming the wind."
+        },
+        {
+          "en": "The pizza expert says I need more cheese and less worry.",
+          "zh": "披萨专家说我该多放芝士少操心。",
+          "cloze": "The pizza ______ says I need more cheese and less worry."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ex-(出)+pert(尝试，来自拉丁语)→试出来的→专家"
+      },
+      "phrases": [
+        {
+          "en": "an expert in/at",
+          "zh": "……方面的专家"
+        },
+        {
+          "en": "expert advice",
+          "zh": "专业建议"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "experts",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：an expert in/at (doing) sth，介词用 in 或 at 都行，如 an expert at cooking；勿与 expect(期待)、except(除了)混淆拼写"
+        },
+        {
+          "level": "senior",
+          "content": "词义辨析：expert(专家) / specialist(专科专家) / master(大师)；expert 作形容词意为'熟练的'，如 be expert at driving 车技娴熟"
+        }
+      ]
+    },
+    {
+      "id": "expect",
+      "word": "expect",
+      "phonetic": {
+        "uk": "/ɪkˈspekt/",
+        "us": "/ɪkˈspekt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "期待，盼望"
+        },
+        {
+          "pos": "v.",
+          "meaning": "预料，预计"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "except",
+          "pos": "prep.",
+          "meaning": "除了"
+        },
+        {
+          "word": "accept",
+          "pos": "v.",
+          "meaning": "接受"
+        },
+        {
+          "word": "expert",
+          "pos": "n.",
+          "meaning": "专家"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Never expect a quiet birthday when the dog knows how to bark.",
+          "zh": "狗会叫，就别指望生日安静。",
+          "cloze": "Never ______ a quiet birthday when the dog knows how to bark."
+        },
+        {
+          "en": "We expected rain and wore boots; the sun laughed all day.",
+          "zh": "我们预计下雨穿了靴子，太阳笑了一天。",
+          "cloze": "We ______ rain and wore boots; the sun laughed all day."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ex-(向外)+pect(看，同 respect 的 spect)→向外张望→期待",
+        "roots": [
+          "ex- 向外",
+          "(s)pect 看"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "expect too much of",
+          "zh": "对……期望过高"
+        },
+        {
+          "en": "as expected",
+          "zh": "不出所料"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "expects",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "expected",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：expect(期待) / accept(接受)：I expect your letter 期待来信，I accept your letter 收下信；固定搭配 expect sb to do sth 期望某人做某事"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：as expected(不出所料) / be widely expected to(被普遍认为将……)；与 except 拼写仅差中间的字母，阅读高频混淆点"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "word": "experience",
+      "phonetic": {
+        "uk": "/ɪkˈspɪəriəns/",
+        "us": "/ɪkˈspɪriəns/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "经验，经历"
+        },
+        {
+          "pos": "v.",
+          "meaning": "体验，经历"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "experiment",
+          "pos": "n.",
+          "meaning": "实验"
+        },
+        {
+          "word": "expense",
+          "pos": "n.",
+          "meaning": "花费"
+        },
+        {
+          "word": "existence",
+          "pos": "n.",
+          "meaning": "存在"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Grandpa has camping experience: he scared a bear with his snoring.",
+          "zh": "爷爷有露营经验：打呼噜吓跑过熊。",
+          "cloze": "Grandpa has camping ______: he scared a bear with his snoring."
+        },
+        {
+          "en": "My first cooking experience created smoke, tears, and one brave pancake.",
+          "zh": "我第一次做饭，造出了烟、眼泪和勇敢的煎饼。",
+          "cloze": "My first cooking ______ created smoke, tears, and one brave pancake."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ex-(向外)+peri(尝试，同 peril 危险)+ence→亲身试过的事→经验、经历",
+        "roots": [
+          "ex- 向外",
+          "peri 尝试、试验",
+          "-ence 名词后缀"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "from experience",
+          "zh": "根据经验"
+        },
+        {
+          "en": "work experience",
+          "zh": "工作经验"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "experiences",
+          "label": "复数/第三人称单数"
+        },
+        {
+          "form": "experienced",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：experience(经验，不可数；经历，可数) / experiment(实验)：'做实验'是 do an experiment，'经验丰富'是 rich in experience"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：experience 作动词意为'体验、遭受'，如 experience great changes 经历巨大变化；experienced 作形容词意为'有经验的'，如 an experienced teacher"
+        }
+      ]
+    },
+    {
+      "id": "country",
+      "word": "country",
+      "phonetic": {
+        "uk": "/ˈkʌntri/",
+        "us": "/ˈkʌntri/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "国家"
+        },
+        {
+          "pos": "n.",
+          "meaning": "乡下，乡村"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "county",
+          "pos": "n.",
+          "meaning": "郡"
+        },
+        {
+          "word": "contrary",
+          "pos": "adj.",
+          "meaning": "相反的"
+        },
+        {
+          "word": "century",
+          "pos": "n.",
+          "meaning": "世纪"
+        }
+      ],
+      "examples": [
+        {
+          "en": "In the country, roosters wear tiny watches and crow on time.",
+          "zh": "乡下公鸡戴手表，准点打鸣。",
+          "cloze": "In the ______, roosters wear tiny watches and crow on time."
+        },
+        {
+          "en": "This country has more trees than people and happier squirrels.",
+          "zh": "这个国家树比人多，松鼠也更开心。",
+          "cloze": "This ______ has more trees than people and happier squirrels."
+        }
+      ],
+      "mnemonic": {
+        "tip": "count(数)+ry→能数出边界的一片地→国家；country 还指乡下"
+      },
+      "phrases": [
+        {
+          "en": "in the country",
+          "zh": "在乡下"
+        },
+        {
+          "en": "developing country",
+          "zh": "发展中国家"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "countries",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：country(国家；乡下) / county(郡) / countryside(乡村地区)：'乡下'用 country 或 countryside 都行，但 county 是英国行政区"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：country 还表示'乡下、乡村'(=the countryside)，与 the city 相对；名词复数 countries 变 y 为 i 加 es"
+        }
+      ]
+    },
+    {
+      "id": "invent",
+      "word": "invent",
+      "phonetic": {
+        "uk": "/ɪnˈvent/",
+        "us": "/ɪnˈvent/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "发明，创造"
+        },
+        {
+          "pos": "v.",
+          "meaning": "捏造，编造"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "invest",
+          "pos": "v.",
+          "meaning": "投资"
+        },
+        {
+          "word": "invite",
+          "pos": "v.",
+          "meaning": "邀请"
+        },
+        {
+          "word": "prevent",
+          "pos": "v.",
+          "meaning": "阻止"
+        }
+      ],
+      "examples": [
+        {
+          "en": "She invented a machine that turns homework into pizza.",
+          "zh": "她发明了把作业变成披萨的机器。",
+          "cloze": "She ______ a machine that turns homework into pizza."
+        },
+        {
+          "en": "My dog invented a dance and performed it on the wet floor.",
+          "zh": "我家狗发明新舞，在湿地板上首演。",
+          "cloze": "My dog ______ a dance and performed it on the wet floor."
+        }
+      ],
+      "mnemonic": {
+        "tip": "in-(进入)+vent(来，同 adventure)→想出来的东西→发明",
+        "roots": [
+          "in- 进入",
+          "vent 来，来到"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "invent a new machine",
+          "zh": "发明一种新机器"
+        },
+        {
+          "en": "invent an excuse",
+          "zh": "编造借口"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "invents",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "invented",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：invent(发明，创造出原来没有的) / discover(发现，找到本来就存在的)：发现美洲是 discover America，不能用 invent；名词是 invention(发明)、inventor(发明家)"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：invent 还表示'捏造、编造'，如 invent a story 编故事、invent an excuse 编借口，阅读中常考贬义用法"
+        }
+      ]
+    },
+    {
+      "id": "invest",
+      "word": "invest",
+      "phonetic": {
+        "uk": "/ɪnˈvest/",
+        "us": "/ɪnˈvest/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "投资"
+        },
+        {
+          "pos": "v.",
+          "meaning": "投入（时间、精力）"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "invent",
+          "pos": "v.",
+          "meaning": "发明"
+        },
+        {
+          "word": "invite",
+          "pos": "v.",
+          "meaning": "邀请"
+        },
+        {
+          "word": "vest",
+          "pos": "n.",
+          "meaning": "背心"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Dad invested all his money in a company that sells warm ice.",
+          "zh": "老爸把钱全投进卖温冰淇淋的公司。",
+          "cloze": "Dad ______ all his money in a company that sells warm ice."
+        },
+        {
+          "en": "I invested three hours training my cat to fetch; she napped.",
+          "zh": "我花三小时训猫捡球，它直接睡了。",
+          "cloze": "I ______ three hours training my cat to fetch; she napped."
+        }
+      ],
+      "mnemonic": {
+        "tip": "in-(进入)+vest(背心)→把钱穿在身上→投资；vest 背心就是马甲"
+      },
+      "phrases": [
+        {
+          "en": "invest in",
+          "zh": "投资于"
+        },
+        {
+          "en": "invest time in",
+          "zh": "在……上投入时间"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "invests",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "invested",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：invest money/time in (doing) sth 投入钱/时间做某事，介词用 in 不用 on；易混拼写 invest / invent / invite"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：invest 还表示'投入(精力等)'，如 invest effort in one's studies 投入精力学习；名词 investment(投资)、investor(投资者)"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "word": "invite",
+      "phonetic": {
+        "uk": "/ɪnˈvaɪt/",
+        "us": "/ɪnˈvaɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "邀请"
+        },
+        {
+          "pos": "v.",
+          "meaning": "招致，引起"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "invent",
+          "pos": "v.",
+          "meaning": "发明"
+        },
+        {
+          "word": "invest",
+          "pos": "v.",
+          "meaning": "投资"
+        },
+        {
+          "word": "infinite",
+          "pos": "adj.",
+          "meaning": "无限的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I invited my shadow to dinner; it came only for the soup.",
+          "zh": "我请影子吃饭，它只对汤感兴趣。",
+          "cloze": "I ______ my shadow to dinner; it came only for the soup."
+        },
+        {
+          "en": "Never invite the goat to a party; he ate the last one.",
+          "zh": "别请山羊参加派对，上次的派对被吃没了。",
+          "cloze": "Never ______ the goat to a party; he ate the last one."
+        }
+      ],
+      "mnemonic": {
+        "tip": "in-(进入)+vit(吸引，同 vitality 活力)+e→吸引人进来→邀请"
+      },
+      "phrases": [
+        {
+          "en": "invite sb to dinner",
+          "zh": "请某人吃饭"
+        },
+        {
+          "en": "invite trouble",
+          "zh": "招惹麻烦"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "invites",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "invited",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：invite sb to + 地点(请某人去某地) / invite sb to do sth(邀请某人做某事)；名词是 invitation(邀请函)"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：invite 还表示'招致、引起'，如 invite danger/disaster 招来危险/灾难，常考贬义用法"
+        }
+      ]
+    },
+    {
+      "id": "produce",
+      "word": "produce",
+      "phonetic": {
+        "uk": "/prəˈdjuːs/",
+        "us": "/prəˈduːs/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "生产，出产"
+        },
+        {
+          "pos": "n.",
+          "meaning": "农产品"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "product",
+          "pos": "n.",
+          "meaning": "产品"
+        },
+        {
+          "word": "reduce",
+          "pos": "v.",
+          "meaning": "减少"
+        },
+        {
+          "word": "introduce",
+          "pos": "v.",
+          "meaning": "介绍"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our robot produces one sandwich a day and takes the rest off.",
+          "zh": "机器人每天做一个三明治，其余时间休假。",
+          "cloze": "Our robot ______ one sandwich a day and takes the rest off."
+        },
+        {
+          "en": "This farm produces the loudest watermelons in the whole county.",
+          "zh": "这农场出产全县最响的西瓜。",
+          "cloze": "This farm ______ the loudest watermelons in the whole county."
+        }
+      ],
+      "mnemonic": {
+        "tip": "pro-(向前)+duce(引导，同 introduce)→往前引出来→生产",
+        "roots": [
+          "pro- 向前",
+          "duce/duct 引导"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "produce electricity",
+          "zh": "发电"
+        },
+        {
+          "en": "farm produce",
+          "zh": "农产品"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "produces",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "produced",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：produce(生产，动词，重音在后 /prəˈdjuːs/) / product(产品，名词，重音在前 /ˈprɒdʌkt/)：'中国制造'是 made in China，'生产汽车'是 produce cars"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：produce 作名词(不可数)表示'农产品'，重音在前 /ˈprɒdjuːs/，如 fresh produce 新鲜农产品；名词 producer(生产者)、production(生产)"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "word": "product",
+      "phonetic": {
+        "uk": "/ˈprɒdʌkt/",
+        "us": "/ˈprɑːdʌkt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "产品，制品"
+        },
+        {
+          "pos": "n.",
+          "meaning": "产物，成果"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "produce",
+          "pos": "v.",
+          "meaning": "生产"
+        },
+        {
+          "word": "protect",
+          "pos": "v.",
+          "meaning": "保护"
+        },
+        {
+          "word": "project",
+          "pos": "n.",
+          "meaning": "项目"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our new product is a clock that only rings on birthdays.",
+          "zh": "新产品是只在生日当天响的闹钟。",
+          "cloze": "Our new ______ is a clock that only rings on birthdays."
+        },
+        {
+          "en": "The best product here is a hat that never gets lost.",
+          "zh": "这里最棒的产品是永不丢失的帽子。",
+          "cloze": "The best ______ here is a hat that never gets lost."
+        }
+      ],
+      "mnemonic": {
+        "tip": "pro-(向前)+duct(引导)→被引导出来的东西→产品；produce(生产)是动词",
+        "roots": [
+          "pro- 向前",
+          "duct 引导"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "new product",
+          "zh": "新产品"
+        },
+        {
+          "en": "product quality",
+          "zh": "产品质量"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "products",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：product(产品，名词) / produce(生产，动词) / production(生产，名词)：工厂生产产品是 The factory produces products，两个词拼写别搞反"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：product 还表示'产物、结果'，如 the product of hard work 努力的成果；构词 family：produce / product / production / productive"
+        }
+      ]
+    },
+    {
+      "id": "protect",
+      "word": "protect",
+      "phonetic": {
+        "uk": "/prəˈtekt/",
+        "us": "/prəˈtekt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "保护，防护"
+        },
+        {
+          "pos": "v.",
+          "meaning": "防护，投保"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "product",
+          "pos": "n.",
+          "meaning": "产品"
+        },
+        {
+          "word": "protest",
+          "pos": "v.",
+          "meaning": "抗议"
+        },
+        {
+          "word": "project",
+          "pos": "n.",
+          "meaning": "项目"
+        }
+      ],
+      "examples": [
+        {
+          "en": "This hat protects my hair from wind and from compliments.",
+          "zh": "这顶帽子保护头发，防风也防夸奖。",
+          "cloze": "This hat ______ my hair from wind and from compliments."
+        },
+        {
+          "en": "Mama duck protects her babies with a very serious angry face.",
+          "zh": "鸭妈妈用一张严肃臭脸保护宝宝。",
+          "cloze": "Mama duck ______ her babies with a very serious angry face."
+        }
+      ],
+      "mnemonic": {
+        "tip": "pro-(在前)+tect(盖，同 detect 发现)→挡在前面盖住→保护",
+        "roots": [
+          "pro- 在前",
+          "tect 盖，遮盖"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "protect ... from ...",
+          "zh": "保护……免受……"
+        },
+        {
+          "en": "protect the environment",
+          "zh": "保护环境"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "protects",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "protected",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：protect sb/sth from (doing) sth 保护……免受……，from 后接名词或动名词；名词 protection(保护)"
+        },
+        {
+          "level": "senior",
+          "content": "词义辨析：protect(保护……免遭) / prevent(阻止……发生)：protect him from danger 保护他免遭危险，prevent him from going 阻止他去；拼写勿混 protest(抗议)"
+        }
+      ]
+    },
+    {
+      "id": "object",
+      "word": "object",
+      "phonetic": {
+        "uk": "/ˈɒbdʒɪkt/",
+        "us": "/ˈɑːbdʒɪkt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "物体，东西"
+        },
+        {
+          "pos": "v.",
+          "meaning": "反对"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "subject",
+          "pos": "n.",
+          "meaning": "科目"
+        },
+        {
+          "word": "project",
+          "pos": "n.",
+          "meaning": "项目"
+        },
+        {
+          "word": "reject",
+          "pos": "v.",
+          "meaning": "拒绝"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The strange object in my soup turned out to be a spoon.",
+          "zh": "汤里的怪东西原来是把勺子。",
+          "cloze": "The strange ______ in my soup turned out to be a spoon."
+        },
+        {
+          "en": "Dad objects to the cat sleeping on his laptop; the cat disagrees.",
+          "zh": "老爸反对猫睡他电脑，猫不同意。",
+          "cloze": "Dad ______ to the cat sleeping on his laptop; the cat disagrees."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ob-(对着)+ject(扔)→扔到眼前的东西→物体；动词'反对'是把话扔回去",
+        "roots": [
+          "ob- 对着",
+          "ject 扔，投掷"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "object to (doing) sth",
+          "zh": "反对(做)某事"
+        },
+        {
+          "en": "a strange object",
+          "zh": "不明物体"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "objects",
+          "label": "复数/第三人称单数"
+        },
+        {
+          "form": "objected",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：object(物体，名词 /ˈɒbdʒɪkt/) / subject(科目、主语)：一节课的两个科目是 two subjects，桌上的东西是 objects；固定搭配 object to 反对，to 是介词"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：object 作动词表示'反对'，重音后移 /əbˈdʒekt/，如 object to the plan 反对计划；名词 objection(异议)；宾语叫 object，主语叫 subject"
+        }
+      ]
+    },
+    {
+      "id": "subject",
+      "word": "subject",
+      "phonetic": {
+        "uk": "/ˈsʌbdʒɪkt/",
+        "us": "/ˈsʌbdʒɪkt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "科目，学科"
+        },
+        {
+          "pos": "n.",
+          "meaning": "主题；主语"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "object",
+          "pos": "n.",
+          "meaning": "物体"
+        },
+        {
+          "word": "project",
+          "pos": "n.",
+          "meaning": "项目"
+        },
+        {
+          "word": "suburb",
+          "pos": "n.",
+          "meaning": "郊区"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My favorite subject is lunch, and math comes after the food.",
+          "zh": "我最爱的科目是午饭，数学排在吃饱后。",
+          "cloze": "My favorite ______ is lunch, and math comes after the food."
+        },
+        {
+          "en": "Today's subject is why my dog ate the homework again.",
+          "zh": "今天的主题是狗为啥又吃了作业。",
+          "cloze": "Today's ______ is why my dog ate the homework again."
+        }
+      ],
+      "mnemonic": {
+        "tip": "sub-(在下)+ject(扔)→扔在下面让你钻研的→科目；扔出的话题→主题",
+        "roots": [
+          "sub- 在下",
+          "ject 扔，投掷"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "favorite subject",
+          "zh": "最喜欢的科目"
+        },
+        {
+          "en": "change the subject",
+          "zh": "换个话题"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "subjects",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：subject(科目) / object(物体)：school subjects 学校科目；subject 还指语法中的'主语'，object 是'宾语'；change the subject 换话题"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：subject 还表示'主题、话题'和'主语'；be subject to 表示'受……支配、易遭受'，如 be subject to change 可能有变动，考试高频"
+        }
+      ]
+    },
+    {
+      "id": "metal",
+      "word": "metal",
+      "phonetic": {
+        "uk": "/ˈmetl/",
+        "us": "/ˈmetl/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "金属"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "金属制成的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "medal",
+          "pos": "n.",
+          "meaning": "奖牌"
+        },
+        {
+          "word": "mental",
+          "pos": "adj.",
+          "meaning": "精神的"
+        },
+        {
+          "word": "method",
+          "pos": "n.",
+          "meaning": "方法"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My metal lunchbox survived a fall and now has a cool dent.",
+          "zh": "金属饭盒摔过之后多了个酷炫凹痕。",
+          "cloze": "My ______ lunchbox survived a fall and now has a cool dent."
+        },
+        {
+          "en": "The robot eats metal noodles with a very loud fork.",
+          "zh": "机器人用超响的叉子吃金属面条。",
+          "cloze": "The robot eats ______ noodles with a very loud fork."
+        }
+      ],
+      "mnemonic": {
+        "tip": "metal(金属)与 medal(奖牌)只差一个字母：奖牌是金属做的"
+      },
+      "phrases": [
+        {
+          "en": "heavy metal",
+          "zh": "重金属(音乐/金属)"
+        },
+        {
+          "en": "a metal detector",
+          "zh": "金属探测器"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "metals",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：metal(金属) / medal(奖牌) / mental(精神的) 三词同音近形，听力易混；'金属做的'用 metal 或 metallic"
+        },
+        {
+          "level": "senior",
+          "content": "词义辨析：metal(金属) / mental(心理的、精神的)：mental health 心理健康，与 metal 无关；metallic 表示'金属般的'，如 a metallic sound"
+        }
+      ]
+    },
+    {
+      "id": "medal",
+      "word": "medal",
+      "phonetic": {
+        "uk": "/ˈmedl/",
+        "us": "/ˈmedl/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "奖牌，勋章"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "metal",
+          "pos": "n.",
+          "meaning": "金属"
+        },
+        {
+          "word": "mental",
+          "pos": "adj.",
+          "meaning": "精神的"
+        },
+        {
+          "word": "model",
+          "pos": "n.",
+          "meaning": "模型"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Grandpa won a medal for the tallest sunflower on the street.",
+          "zh": "爷爷种出街上最高的向日葵，得了奖牌。",
+          "cloze": "Grandpa won a ______ for the tallest sunflower on the street."
+        },
+        {
+          "en": "I won a napping medal and slept right through the ceremony.",
+          "zh": "我拿下午睡奖牌，睡过了颁奖典礼。",
+          "cloze": "I won a napping ______ and slept right through the ceremony."
+        }
+      ],
+      "mnemonic": {
+        "tip": "medal(奖牌)比 metal(金属)少一个 e：奖牌当然是金属做的"
+      },
+      "phrases": [
+        {
+          "en": "win a gold medal",
+          "zh": "赢得金牌"
+        },
+        {
+          "en": "medal ceremony",
+          "zh": "颁奖仪式"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "medals",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：medal(奖牌) / metal(金属) 只差一个字母；'获得金牌'是 win/get a gold medal，不能说 win a gold metal"
+        },
+        {
+          "level": "senior",
+          "content": "词义辨析：medal(奖牌) / prize(奖品) / award(奖项)：奥运会上拿 medal，比赛中拿 prize，典礼上获 award"
+        }
+      ]
+    },
+    {
+      "id": "mental",
+      "word": "mental",
+      "phonetic": {
+        "uk": "/ˈmentl/",
+        "us": "/ˈmentl/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "精神的，心理的"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "智力的，脑力的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "medal",
+          "pos": "n.",
+          "meaning": "奖牌"
+        },
+        {
+          "word": "metal",
+          "pos": "n.",
+          "meaning": "金属"
+        },
+        {
+          "word": "mentor",
+          "pos": "n.",
+          "meaning": "导师"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Mental math is good exercise, so I always use a calculator.",
+          "zh": "心算是好锻炼，所以我永远用计算器。",
+          "cloze": "______ math is good exercise, so I always use a calculator."
+        },
+        {
+          "en": "After the roller coaster, my mental state went on vacation.",
+          "zh": "坐完过山车，我的精神状态去度假了。",
+          "cloze": "After the roller coaster, my ______ state went on vacation."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ment(头脑，同 mind)+al(形容词后缀)→头脑里的→精神的；勿与 metal(金属)混淆",
+        "roots": [
+          "ment/mind 头脑",
+          "-al 形容词后缀"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "mental health",
+          "zh": "心理健康"
+        },
+        {
+          "en": "mental arithmetic",
+          "zh": "心算"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "more mental",
+          "label": "比较级"
+        },
+        {
+          "form": "most mental",
+          "label": "最高级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：mental(精神的)与 metal(金属)同音近形，听写高频错词；mental health 心理健康是课文常考搭配"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：mental health / mental stress / mental arithmetic，作文谈减负话题必备；mentally 作副词，如 mentally tired 精神疲惫"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "word": "price",
+      "phonetic": {
+        "uk": "/praɪs/",
+        "us": "/praɪs/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "价格，价钱"
+        },
+        {
+          "pos": "n.",
+          "meaning": "代价"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "prize",
+          "pos": "n.",
+          "meaning": "奖品"
+        },
+        {
+          "word": "pride",
+          "pos": "n.",
+          "meaning": "自豪"
+        },
+        {
+          "word": "police",
+          "pos": "n.",
+          "meaning": "警察"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The price of this hat is three cookies and a good joke.",
+          "zh": "这帽子的价钱是三块饼干加一个笑话。",
+          "cloze": "The ______ of this hat is three cookies and a good joke."
+        },
+        {
+          "en": "Big sale! Air guitars now have a very low price.",
+          "zh": "大减价！空气吉他现在超便宜。",
+          "cloze": "Big sale! Air guitars now have a very low ______."
+        }
+      ],
+      "mnemonic": {
+        "tip": "price(价格)与 prize(奖品)只差一个字母：花价格(price)赢奖品(prize)"
+      },
+      "phrases": [
+        {
+          "en": "at a low price",
+          "zh": "以低价"
+        },
+        {
+          "en": "at the price of",
+          "zh": "以……为代价"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "prices",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：the price of sth ……的价格；提问价格用 What's the price of ...? 或 How much ...?；注意'价格高/低'说 high/low price，不说 expensive/cheap price"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：price 还表示'代价'，at the price of freedom 以自由为代价；priced 表示'定价的'，如 reasonably priced 价格公道"
+        }
+      ]
+    },
+    {
+      "id": "prize",
+      "word": "prize",
+      "phonetic": {
+        "uk": "/praɪz/",
+        "us": "/praɪz/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "奖品，奖赏"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "得奖的，一流的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "price",
+          "pos": "n.",
+          "meaning": "价格"
+        },
+        {
+          "word": "pride",
+          "pos": "n.",
+          "meaning": "自豪"
+        },
+        {
+          "word": "prime",
+          "pos": "adj.",
+          "meaning": "首要的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The prize for the slowest runner was a golden snail.",
+          "zh": "最慢选手的奖品是只金蜗牛。",
+          "cloze": "The ______ for the slowest runner was a golden snail."
+        },
+        {
+          "en": "First prize is a mountain of cheese taller than the winner.",
+          "zh": "一等奖是一座比冠军还高的奶酪山。",
+          "cloze": "First ______ is a mountain of cheese taller than the winner."
+        }
+      ],
+      "mnemonic": {
+        "tip": "prize 末尾是 z，像奖杯上的闪光；price 末尾是 c，像掏钱的 sound"
+      },
+      "phrases": [
+        {
+          "en": "win first prize",
+          "zh": "赢得一等奖"
+        },
+        {
+          "en": "prize winner",
+          "zh": "获奖者"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "prizes",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：prize(奖品) / price(价格)：win a prize 获奖，at a good price 价格实惠；拼写差一个字母，考试最爱考"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：prize 作形容词表示'得奖的、一流的'，如 a prize-winning novel 获奖小说、a prize idiot 不折不扣的傻瓜(幽默用法)"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "word": "police",
+      "phonetic": {
+        "uk": "/pəˈliːs/",
+        "us": "/pəˈliːs/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "警察，警方"
+        },
+        {
+          "pos": "n.",
+          "meaning": "治安部门"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "policy",
+          "pos": "n.",
+          "meaning": "政策"
+        },
+        {
+          "word": "polite",
+          "pos": "adj.",
+          "meaning": "礼貌的"
+        },
+        {
+          "word": "polish",
+          "pos": "v.",
+          "meaning": "擦亮"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The police came because a duck stole three bread rolls.",
+          "zh": "警察来了，一只鸭子偷了三个面包。",
+          "cloze": "The ______ came because a duck stole three bread rolls."
+        },
+        {
+          "en": "Call the police! The cat has taken the sofa hostage again.",
+          "zh": "报警！猫又把沙发占为人质。",
+          "cloze": "Call the ______! The cat has taken the sofa hostage again."
+        }
+      ],
+      "mnemonic": {
+        "tip": "police 警察在 policy 政策的后半边管着 polite 礼貌：pol- 开头三兄弟，后缀不同义不同"
+      },
+      "phrases": [
+        {
+          "en": "call the police",
+          "zh": "报警"
+        },
+        {
+          "en": "police station",
+          "zh": "警察局"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "policeman",
+          "label": "单数(男警察)"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "语法要点：police 作主语时谓语用复数：The police are looking for him.(不能用 is)；'一名警察'说 a policeman/policewoman，不说 a police"
+        },
+        {
+          "level": "senior",
+          "content": "词义辨析：police(警方，集合名词) / policy(政策) / polite(礼貌的)：government policy 政府政策，与 police 无关"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "word": "policy",
+      "phonetic": {
+        "uk": "/ˈpɒləsi/",
+        "us": "/ˈpɑːləsi/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "政策，方针"
+        },
+        {
+          "pos": "n.",
+          "meaning": "保险单；原则"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "police",
+          "pos": "n.",
+          "meaning": "警察"
+        },
+        {
+          "word": "polite",
+          "pos": "adj.",
+          "meaning": "礼貌的"
+        },
+        {
+          "word": "polish",
+          "pos": "v.",
+          "meaning": "擦亮"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our house policy says whoever cooks never does the dishes.",
+          "zh": "家规：做饭的人不用洗碗。",
+          "cloze": "Our house ______ says whoever cooks never does the dishes."
+        },
+        {
+          "en": "The school policy allows hats on Fridays; joy fills the halls.",
+          "zh": "学校新规周五能戴帽子，走廊一片欢腾。",
+          "cloze": "The school ______ allows hats on Fridays; joy fills the halls."
+        }
+      ],
+      "mnemonic": {
+        "tip": "police(警察)执行 policy(政策)：pol- 开头，-ice 人、-icy 事"
+      },
+      "phrases": [
+        {
+          "en": "make a policy",
+          "zh": "制定政策"
+        },
+        {
+          "en": "a strict policy",
+          "zh": "严格的政策"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "policies",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：policy(政策) / police(警察) 只差末尾两个字母；复数 policies 变 y 为 i 加 es"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：policy 还指'保险单'(an insurance policy)和'办事原则'(honesty is my policy 诚实是我的准则)"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "word": "polite",
+      "phonetic": {
+        "uk": "/pəˈlaɪt/",
+        "us": "/pəˈlaɪt/"
+      },
+      "senses": [
+        {
+          "pos": "adj.",
+          "meaning": "礼貌的，客气的"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "有教养的，文雅的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "police",
+          "pos": "n.",
+          "meaning": "警察"
+        },
+        {
+          "word": "policy",
+          "pos": "n.",
+          "meaning": "政策"
+        },
+        {
+          "word": "pilot",
+          "pos": "n.",
+          "meaning": "飞行员"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The polite dog waits for the door, then uses the window.",
+          "zh": "礼貌的狗等开门，然后走窗户。",
+          "cloze": "The ______ dog waits for the door, then uses the window."
+        },
+        {
+          "en": "He is so polite that he says sorry to the table.",
+          "zh": "他礼貌到撞到桌子都要道歉。",
+          "cloze": "He is so ______ that he says sorry to the table."
+        }
+      ],
+      "mnemonic": {
+        "tip": "pol(同 police 的词干，管秩序)+ite→守规矩的→礼貌的"
+      },
+      "phrases": [
+        {
+          "en": "be polite to sb",
+          "zh": "对某人有礼貌"
+        },
+        {
+          "en": "a polite smile",
+          "zh": "礼貌的微笑"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "politely",
+          "label": "副词"
+        },
+        {
+          "form": "more polite",
+          "label": "比较级"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：be polite to sb 对某人有礼貌(介词用 to)；反义词 impolite/rude；It is polite of sb to do sth 某人做某事很有礼貌"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：polite society 上流社会、a polite refusal 婉拒，polite 有时暗示'客套而非真心'，如 a polite lie 客气的谎言"
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "word": "rise",
+      "phonetic": {
+        "uk": "/raɪz/",
+        "us": "/raɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "上升，升起"
+        },
+        {
+          "pos": "n.",
+          "meaning": "上升，增长"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "raise",
+          "pos": "v.",
+          "meaning": "举起"
+        },
+        {
+          "word": "rose",
+          "pos": "n.",
+          "meaning": "玫瑰"
+        },
+        {
+          "word": "risk",
+          "pos": "n.",
+          "meaning": "风险"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sun rises early because it has no snooze button.",
+          "zh": "太阳起得早，因为它没有贪睡键。",
+          "cloze": "The sun ______ early because it has no snooze button."
+        },
+        {
+          "en": "Hot air balloons rise slowly and quietly judge us from above.",
+          "zh": "热气球慢慢升起，在天上默默俯视我们。",
+          "cloze": "Hot air balloons ______ slowly and quietly judge us from above."
+        }
+      ],
+      "mnemonic": {
+        "tip": "rise 是自己'升起'（太阳升起）；raise 是把东西'举起'（需要人动手）；rise-rose-risen 不规则变化",
+        "roots": [
+          "rise 自己上升(不及物)"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "the sun rises",
+          "zh": "太阳升起"
+        },
+        {
+          "en": "rise in price",
+          "zh": "价格上涨"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "rose",
+          "label": "过去式"
+        },
+        {
+          "form": "risen",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：rise(上升，不及物动词，自己升) / raise(举起，及物动词，需要宾语)：The sun rises. 太阳升起；Raise your hand. 举手；不规则变化 rise-rose-risen"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：a sharp rise in / on the rise(正在上升) 可作名词用，如 the rise of online shopping 网购的兴起；give rise to 导致、引起，高级短语"
+        }
+      ]
+    },
+    {
+      "id": "raise",
+      "word": "raise",
+      "phonetic": {
+        "uk": "/reɪz/",
+        "us": "/reɪz/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "举起，抬起"
+        },
+        {
+          "pos": "v.",
+          "meaning": "提高；筹集；抚养"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "rise",
+          "pos": "v.",
+          "meaning": "上升"
+        },
+        {
+          "word": "praise",
+          "pos": "v.",
+          "meaning": "表扬"
+        },
+        {
+          "word": "razor",
+          "pos": "n.",
+          "meaning": "剃须刀"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Raise your hand if you have seen a flying sandwich.",
+          "zh": "见过会飞的三明治的请举手。",
+          "cloze": "______ your hand if you have seen a flying sandwich."
+        },
+        {
+          "en": "Please raise your voice; the goldfish cannot hear you yet.",
+          "zh": "请大点声，金鱼还听不见。",
+          "cloze": "Please ______ your voice; the goldfish cannot hear you yet."
+        }
+      ],
+      "mnemonic": {
+        "tip": "raise 是及物动词，后面必须跟宾语：raise your hand(举手)；rise 是不及物，太阳自己 rise",
+        "roots": [
+          "raise 举起，及物动词"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "raise one's hand",
+          "zh": "举手"
+        },
+        {
+          "en": "raise money",
+          "zh": "筹款"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "raises",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "raised",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：raise one's hand 举手 / raise money 筹款 / raise the price 提价；与 rise 辨析：raise 后必须有宾语，rise 后没有"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：raise 还表示'抚养'(raise a family 养家)和'提出'(raise a question 提出问题)；'涨工资'用 get a raise(美)/get a rise(英)"
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "word": "close",
+      "phonetic": {
+        "uk": "/kləʊz/",
+        "us": "/kloʊz/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "关闭，关上"
+        },
+        {
+          "pos": "adj.",
+          "meaning": "接近的；亲密的"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "clothes",
+          "pos": "n.",
+          "meaning": "衣服"
+        },
+        {
+          "word": "closet",
+          "pos": "n.",
+          "meaning": "壁橱"
+        },
+        {
+          "word": "clause",
+          "pos": "n.",
+          "meaning": "条款"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Please close the fridge; the light has been working overtime.",
+          "zh": "请关冰箱，里面的灯在天天加班。",
+          "cloze": "Please ______ the fridge; the light has been working overtime."
+        },
+        {
+          "en": "My cat is very close to me, especially at dinner.",
+          "zh": "我家猫跟我很亲，尤其吃晚饭时。",
+          "cloze": "My cat is very ______ to me, especially at dinner."
+        }
+      ],
+      "mnemonic": {
+        "tip": "动词读 /kləʊz/(关闭)，形容词读 /kləʊs/(近的)：关门用 z 的音，亲近用 s 的音"
+      },
+      "phrases": [
+        {
+          "en": "close the door",
+          "zh": "关门"
+        },
+        {
+          "en": "be close to",
+          "zh": "离……近；与……亲近"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "closes",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "closed",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：close(关闭，动词 /kləʊz/；近的，形容词 /kləʊs/)；'在……附近'用 close to (the school)，不能用 near to；拼写勿与 clothes(衣服)混淆"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：close 还表示'亲密的'(a close friend 密友)和'势均力敌的'(a close game 激烈的比赛)；be close to doing sth 差点就做某事"
+        }
+      ]
+    },
+    {
+      "id": "crowd",
+      "word": "crowd",
+      "phonetic": {
+        "uk": "/kraʊd/",
+        "us": "/kraʊd/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "人群"
+        },
+        {
+          "pos": "v.",
+          "meaning": "挤满，聚集"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "crown",
+          "pos": "n.",
+          "meaning": "王冠"
+        },
+        {
+          "word": "crow",
+          "pos": "n.",
+          "meaning": "乌鸦"
+        },
+        {
+          "word": "cried",
+          "pos": "v.",
+          "meaning": "哭（cry 的过去式）"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The crowd cheered so loud that the pigeons covered their ears.",
+          "zh": "人群欢呼太大声，鸽子捂住了耳朵。",
+          "cloze": "The ______ cheered so loud that the pigeons covered their ears."
+        },
+        {
+          "en": "A crowd of penguins blocked the door and refused to move.",
+          "zh": "一群企鹅堵住门口，谁也不肯挪。",
+          "cloze": "A ______ of penguins blocked the door and refused to move."
+        }
+      ],
+      "mnemonic": {
+        "tip": "crowd(人群)挤在一起，crown(王冠)戴在头顶：d 是挤在一起的人，n 是头上的冠"
+      },
+      "phrases": [
+        {
+          "en": "a crowd of people",
+          "zh": "一群人"
+        },
+        {
+          "en": "crowd into",
+          "zh": "挤进"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "crowds",
+          "label": "复数/第三人称单数"
+        },
+        {
+          "form": "crowded",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：crowd(人群) / crown(王冠) / crow(乌鸦)：王冠多个 n，乌鸦最短；crowded 作形容词表示'拥挤的'，如 a crowded bus"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：crowd 作动词表示'挤满'，如 Tourists crowded the square.；follow the crowd 随大流，写作常用短语"
+        }
+      ]
+    },
+    {
+      "id": "crown",
+      "word": "crown",
+      "phonetic": {
+        "uk": "/kraʊn/",
+        "us": "/kraʊn/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "王冠，王冠状物"
+        },
+        {
+          "pos": "v.",
+          "meaning": "为……加冕"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "crowd",
+          "pos": "n.",
+          "meaning": "人群"
+        },
+        {
+          "word": "crow",
+          "pos": "n.",
+          "meaning": "乌鸦"
+        },
+        {
+          "word": "brown",
+          "pos": "adj.",
+          "meaning": "棕色的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The king's crown kept sliding over his eyes all day.",
+          "zh": "国王的王冠整天往眼睛上滑。",
+          "cloze": "The king's ______ kept sliding over his eyes all day."
+        },
+        {
+          "en": "The cat sat on the crown and became the new queen.",
+          "zh": "猫坐上王冠，成了新女王。",
+          "cloze": "The cat sat on the ______ and became the new queen."
+        }
+      ],
+      "mnemonic": {
+        "tip": "crow(乌鸦)+n→乌鸦想叼走王冠(crown)：加个 n 就成了王冠"
+      },
+      "phrases": [
+        {
+          "en": "wear the crown",
+          "zh": "戴上王冠，称王"
+        },
+        {
+          "en": "crown prince",
+          "zh": "王储"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "crowns",
+          "label": "复数/第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：crown(王冠)比 crowd(人群)少 d 换 n；牙齿的'牙冠'也叫 crown，一词多义留意"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：crown 作动词表示'加冕、表彰'，如 be crowned champion 被封为冠军；the crown 代指'王位、王权'"
+        }
+      ]
+    },
+    {
+      "id": "fight",
+      "word": "fight",
+      "phonetic": {
+        "uk": "/faɪt/",
+        "us": "/faɪt/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "战斗，打架"
+        },
+        {
+          "pos": "n.",
+          "meaning": "战斗，争吵"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "light",
+          "pos": "n.",
+          "meaning": "光"
+        },
+        {
+          "word": "night",
+          "pos": "n.",
+          "meaning": "夜晚"
+        },
+        {
+          "word": "flight",
+          "pos": "n.",
+          "meaning": "航班"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My two socks fight every night in the washing machine.",
+          "zh": "我的两只袜子每晚在洗衣机里打架。",
+          "cloze": "My two socks ______ every night in the washing machine."
+        },
+        {
+          "en": "Never fight with a goose; they have no sense of humor.",
+          "zh": "别跟大鹅打架，它们没有幽默感。",
+          "cloze": "Never ______ with a goose; they have no sense of humor."
+        }
+      ],
+      "mnemonic": {
+        "tip": "fight-fought-fought 不规则变化；和 flight(航班)只差 l：打架(fight)别耽误航班(flight)"
+      },
+      "phrases": [
+        {
+          "en": "fight against",
+          "zh": "与……作斗争"
+        },
+        {
+          "en": "fight for",
+          "zh": "为……而战"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "fought",
+          "label": "过去式"
+        },
+        {
+          "form": "fights",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：fight with sb(与某人打架/并肩作战) / fight against(对抗) / fight for(为……奋斗)；不规则变化 fight-fought-fought，易错拼写 fought"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：fight poverty/hunger/disease 与贫困/饥饿/疾病作斗争，主题作文高频；put up a good fight 顽强抵抗"
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "word": "flight",
+      "phonetic": {
+        "uk": "/flaɪt/",
+        "us": "/flaɪt/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "航班，飞行"
+        },
+        {
+          "pos": "n.",
+          "meaning": "楼梯的一段；逃跑"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "fight",
+          "pos": "v.",
+          "meaning": "战斗"
+        },
+        {
+          "word": "fright",
+          "pos": "n.",
+          "meaning": "惊吓"
+        },
+        {
+          "word": "light",
+          "pos": "n.",
+          "meaning": "光"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Our flight was late because a pigeon wanted a window seat.",
+          "zh": "航班晚点，一只鸽子非要坐靠窗。",
+          "cloze": "Our ______ was late because a pigeon wanted a window seat."
+        },
+        {
+          "en": "My flight of stairs has forty steps and no mercy.",
+          "zh": "我那段楼梯有四十级，毫不留情。",
+          "cloze": "My ______ of stairs has forty steps and no mercy."
+        }
+      ],
+      "mnemonic": {
+        "tip": "fly 的名词形式：flight；fight(打架)加 l 就能'飞'了"
+      },
+      "phrases": [
+        {
+          "en": "take a flight",
+          "zh": "乘坐航班"
+        },
+        {
+          "en": "a flight of stairs",
+          "zh": "一段楼梯"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "flights",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：flight(航班、飞行) / fly(飞，动词) / fight(打架)：fly 的名词是 flight 不是 flys；'直飞航班'是 a direct/non-stop flight"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：flight 还表示'一段楼梯'(a flight of stairs)和'逃跑'(take flight 逃跑)；in flight 在飞行中"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "word": "sound",
+      "phonetic": {
+        "uk": "/saʊnd/",
+        "us": "/saʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "声音"
+        },
+        {
+          "pos": "v.",
+          "meaning": "听起来"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "found",
+          "pos": "v.",
+          "meaning": "找到"
+        },
+        {
+          "word": "round",
+          "pos": "adj.",
+          "meaning": "圆的"
+        },
+        {
+          "word": "pound",
+          "pos": "n.",
+          "meaning": "英镑"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The sound of the alarm clock and my dreams left together.",
+          "zh": "闹钟一响，我和美梦一起离开。",
+          "cloze": "The ______ of the alarm clock and my dreams left together."
+        },
+        {
+          "en": "Your plan to teach fish to sing sounds ambitious.",
+          "zh": "你教鱼唱歌的计划听起来很有野心。",
+          "cloze": "Your plan to teach fish to sing ______ ambitious."
+        }
+      ],
+      "mnemonic": {
+        "tip": "sound 兼具'声音(名词)'和'听起来(动词)'：听到声音(sound)听起来(sound)很美"
+      },
+      "phrases": [
+        {
+          "en": "sound like",
+          "zh": "听起来像"
+        },
+        {
+          "en": "make a sound",
+          "zh": "发出声音"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "sounds",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "sounded",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：sound + 形容词(听起来……)，如 It sounds good.；sound like + 名词(听起来像……)；系动词后接形容词不接副词"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：sound 作形容词表示'完好的、合理的'(safe and sound 安然无恙；a sound plan 合理的计划)，阅读常考"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "word": "found",
+      "phonetic": {
+        "uk": "/faʊnd/",
+        "us": "/faʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "找到（find 的过去式/过去分词）"
+        },
+        {
+          "pos": "v.",
+          "meaning": "创立，创办"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "sound",
+          "pos": "n.",
+          "meaning": "声音"
+        },
+        {
+          "word": "ground",
+          "pos": "n.",
+          "meaning": "地面"
+        },
+        {
+          "word": "wound",
+          "pos": "n.",
+          "meaning": "伤口"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I found my lost sock behind the fridge with its new family.",
+          "zh": "我在冰箱后找到失踪的袜子，它已另立门户。",
+          "cloze": "I ______ my lost sock behind the fridge with its new family."
+        },
+        {
+          "en": "She found the answer right after she proudly guessed it wrong.",
+          "zh": "她自信满满答错后，才找到了答案。",
+          "cloze": "She ______ the answer right after she proudly guessed it wrong."
+        }
+      ],
+      "mnemonic": {
+        "tip": "find-found-found 找到；另有一个同形词 found 表示'创立'(found a city 建城)，读音相同但来路不同"
+      },
+      "phrases": [
+        {
+          "en": "find out",
+          "zh": "查明，弄清"
+        },
+        {
+          "en": "found a school",
+          "zh": "创办一所学校"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "found",
+          "label": "find 的过去式/过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：found 是 find(找到)的过去式/过去分词，find-found-found 不规则变化；勿与 find 的原形混用，'我找到了'是 I found it，不是 I find it(那是习惯性动作)"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：found 还是独立动词，表示'创立、建立'(found a company 创办公司，be founded in 建立于)，此时过去式是 founded，与 find 无关"
+        }
+      ]
+    },
+    {
+      "id": "ground",
+      "word": "ground",
+      "phonetic": {
+        "uk": "/ɡraʊnd/",
+        "us": "/ɡraʊnd/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "地面"
+        },
+        {
+          "pos": "n.",
+          "meaning": "理由，根据；场地"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "round",
+          "pos": "adj.",
+          "meaning": "圆的"
+        },
+        {
+          "word": "found",
+          "pos": "v.",
+          "meaning": "找到"
+        },
+        {
+          "word": "pound",
+          "pos": "n.",
+          "meaning": "英镑"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The floor is lava, but the ground outside is still safe.",
+          "zh": "地板是岩浆，外面的地面还算安全。",
+          "cloze": "The floor is lava, but the ______ outside is still safe."
+        },
+        {
+          "en": "A goose sat on the ground and owned the whole airport.",
+          "zh": "一只鹅坐在地上，霸占了整个机场。",
+          "cloze": "A goose sat on the ______ and owned the whole airport."
+        }
+      ],
+      "mnemonic": {
+        "tip": "ground 是 grind(磨碎)的过去分词，也是'地面'：round(圆的)在地上(ground)滚"
+      },
+      "phrases": [
+        {
+          "en": "on the ground",
+          "zh": "在地上"
+        },
+        {
+          "en": "playground",
+          "zh": "操场"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "grounds",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：ground(地面、泥土) / floor(室内的地板) / land(陆地、土地)：'掉在地上'是 fall to the ground，'扫地'是 sweep the floor"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：ground 表示'理由、根据'(on what grounds? 以什么理由？)和'场地'(a football ground 足球场)；be grounded 被禁足、停飞，熟词新义"
+        }
+      ]
+    },
+    {
+      "id": "head",
+      "word": "head",
+      "phonetic": {
+        "uk": "/hed/",
+        "us": "/hed/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "头，头部"
+        },
+        {
+          "pos": "n.",
+          "meaning": "领导，负责人"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "read",
+          "pos": "v.",
+          "meaning": "读"
+        },
+        {
+          "word": "lead",
+          "pos": "v.",
+          "meaning": "领导"
+        },
+        {
+          "word": "dead",
+          "pos": "adj.",
+          "meaning": "死的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "My head is full of songs and empty of homework.",
+          "zh": "我脑袋里全是歌，作业一片空白。",
+          "cloze": "My ______ is full of songs and empty of homework."
+        },
+        {
+          "en": "Use your head: the chocolate is not actually invisible.",
+          "zh": "动动脑子：巧克力其实不是隐形的。",
+          "cloze": "Use your ______: the chocolate is not actually invisible."
+        }
+      ],
+      "mnemonic": {
+        "tip": "head 从'头'引申出'上端、领导'：火车头是 head of the train，领导是 head of the family"
+      },
+      "phrases": [
+        {
+          "en": "head to head",
+          "zh": "正面交锋"
+        },
+        {
+          "en": "use your head",
+          "zh": "动动脑子"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "heads",
+          "label": "复数/第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：use your head 动脑子 / from head to toe 从头到脚 / head teacher 校长(英)；'头疼'是 have a headache"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：head 作动词表示'朝向、率领'(head for the door 朝门口走去，head the team 带领团队)；head 还指'负责人'(the head of the department 系主任)"
+        }
+      ]
+    },
+    {
+      "id": "lead",
+      "word": "lead",
+      "phonetic": {
+        "uk": "/liːd/",
+        "us": "/liːd/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "领导，带领"
+        },
+        {
+          "pos": "n.",
+          "meaning": "铅（读 /led/）"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "read",
+          "pos": "v.",
+          "meaning": "读"
+        },
+        {
+          "word": "head",
+          "pos": "n.",
+          "meaning": "头"
+        },
+        {
+          "word": "dead",
+          "pos": "adj.",
+          "meaning": "死的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The duck led the class across the street every morning.",
+          "zh": "那只鸭子每天早上带队过马路。",
+          "cloze": "The duck ______ the class across the street every morning."
+        },
+        {
+          "en": "Grandpa says a pencil without lead is just a brave stick.",
+          "zh": "爷爷说没铅芯的铅笔只是根勇敢的小棍。",
+          "cloze": "Grandpa says a pencil without ______ is just a brave stick."
+        }
+      ],
+      "mnemonic": {
+        "tip": "领导(lead /liːd/)和铅(lead /led/)拼写一样读音不同：带领队伍用长音，铅笔的铅用短音"
+      },
+      "phrases": [
+        {
+          "en": "lead to",
+          "zh": "导致，通向"
+        },
+        {
+          "en": "lead a team",
+          "zh": "带领团队"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "led",
+          "label": "过去式/过去分词"
+        },
+        {
+          "form": "leads",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：lead(带领，动词) / led(过去式) / leader(领导者)：过去式 led 只有一个 e，最易拼错；lead to + 名词 表示'导致'，如 Smoking leads to illness."
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：lead 读 /led/ 时表示'铅'(pencil lead 铅笔芯)；读 /liːd/ 还表示'领先地位'(take the lead 领先)、'主角'(the lead role)；发音辨析是听力难点"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "word": "read",
+      "phonetic": {
+        "uk": "/riːd/",
+        "us": "/riːd/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "读，阅读"
+        },
+        {
+          "pos": "v.",
+          "meaning": "读懂，理解"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "head",
+          "pos": "n.",
+          "meaning": "头"
+        },
+        {
+          "word": "lead",
+          "pos": "v.",
+          "meaning": "领导"
+        },
+        {
+          "word": "ready",
+          "pos": "adj.",
+          "meaning": "准备好的"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I read the map upside down and found a new country.",
+          "zh": "我倒着看地图，发现了一个新国家。",
+          "cloze": "I ______ the map upside down and found a new country."
+        },
+        {
+          "en": "My cat reads my book by sitting on it face-down.",
+          "zh": "我家猫用屁股“读”我的书。",
+          "cloze": "My cat ______ my book by sitting on it face-down."
+        }
+      ],
+      "mnemonic": {
+        "tip": "read 现在式读 /riːd/，过去式拼写不变但读 /red/，和红色 red 同音"
+      },
+      "phrases": [
+        {
+          "en": "read a book",
+          "zh": "读书"
+        },
+        {
+          "en": "read between the lines",
+          "zh": "读懂言外之意"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "read",
+          "label": "过去式/过去分词（读 /red/）"
+        },
+        {
+          "form": "reads",
+          "label": "第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错读音：read 现在式 /riːd/，过去式 /red/，拼写不变读音变，听力必考；'看书'是 read a book，不能说 look/see a book"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：read 还表示'理解、解读'，如 I can read your mind. 我懂你的心思；read between the lines 读懂弦外之音，写作高级表达"
+        }
+      ]
+    },
+    {
+      "id": "wake",
+      "word": "wake",
+      "phonetic": {
+        "uk": "/weɪk/",
+        "us": "/weɪk/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "醒来，唤醒"
+        },
+        {
+          "pos": "v.",
+          "meaning": "意识到，警觉"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "make",
+          "pos": "v.",
+          "meaning": "制作"
+        },
+        {
+          "word": "take",
+          "pos": "v.",
+          "meaning": "拿"
+        },
+        {
+          "word": "lake",
+          "pos": "n.",
+          "meaning": "湖"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I wake up at six because my cat has a job.",
+          "zh": "我六点起床，因为我家猫有工作。",
+          "cloze": "I ______ up at six because my cat has a job."
+        },
+        {
+          "en": "Nothing wakes you up faster than cold milk on your socks.",
+          "zh": "没有什么比袜子上的冷牛奶更提神。",
+          "cloze": "Nothing ______ you up faster than cold milk on your socks."
+        }
+      ],
+      "mnemonic": {
+        "tip": "wake-woke-woken 不规则变化；lake(湖)边醒来(wake)：w 和 l 一换就是湖"
+      },
+      "phrases": [
+        {
+          "en": "wake up",
+          "zh": "醒来"
+        },
+        {
+          "en": "wake sb up",
+          "zh": "叫醒某人"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "woke",
+          "label": "过去式"
+        },
+        {
+          "form": "woken",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：wake up 醒来 / wake sb up 叫醒某人(代词放中间：wake him up)；不规则变化 wake-woke-woken，勿写成 waked"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：wake 还表示'航迹'(in the wake of 在……之后)；作名词表示'守灵'，一词多义阅读常考"
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "word": "lake",
+      "phonetic": {
+        "uk": "/leɪk/",
+        "us": "/leɪk/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "湖"
+        },
+        {
+          "pos": "n.",
+          "meaning": "湖水；大量液体"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "make",
+          "pos": "v.",
+          "meaning": "制作"
+        },
+        {
+          "word": "take",
+          "pos": "v.",
+          "meaning": "拿"
+        },
+        {
+          "word": "wake",
+          "pos": "v.",
+          "meaning": "醒来"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The lake is so calm that the ducks skate on it.",
+          "zh": "湖面平静得鸭子能在上面滑冰。",
+          "cloze": "The ______ is so calm that the ducks skate on it."
+        },
+        {
+          "en": "A duck charged me bread to swim in his lake.",
+          "zh": "鸭子收我面包当湖里游泳的门票。",
+          "cloze": "A duck charged me bread to swim in his ______."
+        }
+      ],
+      "mnemonic": {
+        "tip": "wake(醒来)换首字母成 lake(湖)：清晨在湖边醒来"
+      },
+      "phrases": [
+        {
+          "en": "by the lake",
+          "zh": "在湖边"
+        },
+        {
+          "en": "swim across the lake",
+          "zh": "横渡湖面"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "lakes",
+          "label": "复数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：lake(湖) / river(河) / sea(海)：'在湖里游泳'是 swim in the lake；Great Lakes 五大湖，专有名词首字母大写"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：a lake of fire/flame 火海(a lake of ...) 表示'一大片液体'，文学描写用法；lakeside 湖畔的，写作场景词"
+        }
+      ]
+    },
+    {
+      "id": "shake",
+      "word": "shake",
+      "phonetic": {
+        "uk": "/ʃeɪk/",
+        "us": "/ʃeɪk/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "摇动，摇晃"
+        },
+        {
+          "pos": "v.",
+          "meaning": "握手；发抖"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "snake",
+          "pos": "n.",
+          "meaning": "蛇"
+        },
+        {
+          "word": "shade",
+          "pos": "n.",
+          "meaning": "阴凉"
+        },
+        {
+          "word": "shave",
+          "pos": "v.",
+          "meaning": "刮"
+        }
+      ],
+      "examples": [
+        {
+          "en": "Shake the juice box; the last drop hides at the bottom.",
+          "zh": "摇摇果汁盒，最后一滴藏在底下。",
+          "cloze": "______ the juice box; the last drop hides at the bottom."
+        },
+        {
+          "en": "I shook hands with a magician and lost my watch.",
+          "zh": "我和魔术师握手，手表就没了。",
+          "cloze": "I ______ hands with a magician and lost my watch."
+        }
+      ],
+      "mnemonic": {
+        "tip": "shake-shook-shaken；shake(摇动)和 snake(蛇)只差一个字母：蛇摇动身体"
+      },
+      "phrases": [
+        {
+          "en": "shake hands",
+          "zh": "握手"
+        },
+        {
+          "en": "milkshake",
+          "zh": "奶昔"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "shook",
+          "label": "过去式"
+        },
+        {
+          "form": "shaken",
+          "label": "过去分词"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "固定搭配：shake hands with sb 与某人握手；不规则变化 shake-shook-shaken；milkshake 奶昔是合成词"
+        },
+        {
+          "level": "senior",
+          "content": "熟词僻义：shake 还表示'动摇'(shake one's confidence 动摇信心)和'发抖'(shake with cold 冷得发抖)；shaky 颤抖的、不稳的"
+        }
+      ]
+    },
+    {
+      "id": "snake",
+      "word": "snake",
+      "phonetic": {
+        "uk": "/sneɪk/",
+        "us": "/sneɪk/"
+      },
+      "senses": [
+        {
+          "pos": "n.",
+          "meaning": "蛇"
+        },
+        {
+          "pos": "v.",
+          "meaning": "蜿蜒前行"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "shake",
+          "pos": "v.",
+          "meaning": "摇动"
+        },
+        {
+          "word": "snack",
+          "pos": "n.",
+          "meaning": "零食"
+        },
+        {
+          "word": "snail",
+          "pos": "n.",
+          "meaning": "蜗牛"
+        }
+      ],
+      "examples": [
+        {
+          "en": "The snake wore my glasses and looked very smart.",
+          "zh": "蛇戴着我的眼镜，看起来很聪明。",
+          "cloze": "The ______ wore my glasses and looked very smart."
+        },
+        {
+          "en": "A snake in my shoe gave me a very slow surprise.",
+          "zh": "鞋里的蛇给了我个慢吞吞的惊喜。",
+          "cloze": "A ______ in my shoe gave me a very slow surprise."
+        }
+      ],
+      "mnemonic": {
+        "tip": "snake(蛇)扭动像 shake(摇动)；snack(零食)少个 l，snail(蜗牛)结尾是 ail"
+      },
+      "phrases": [
+        {
+          "en": "a snake in the grass",
+          "zh": "草丛里的蛇，暗藏的敌人"
+        },
+        {
+          "en": "snake charmer",
+          "zh": "弄蛇人"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "snakes",
+          "label": "复数/第三人称单数"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "易错拼写：snake(蛇) / snack(零食) / snail(蜗牛) 三个 s 开头的词：蛇有 e，零食有 c，蜗牛有 il"
+        },
+        {
+          "level": "senior",
+          "content": "习语积累：a snake in the grass 暗藏的敌人(谚语)；snake 作动词表示'蜿蜒前行'，如 The river snakes through the valley. 河流蜿蜒穿过山谷"
+        }
+      ]
+    },
+    {
+      "id": "receive",
+      "word": "receive",
+      "phonetic": {
+        "uk": "/rɪˈsiːv/",
+        "us": "/rɪˈsiːv/"
+      },
+      "senses": [
+        {
+          "pos": "v.",
+          "meaning": "收到，接到"
+        },
+        {
+          "pos": "v.",
+          "meaning": "接待，接纳"
+        }
+      ],
+      "distractors": [
+        {
+          "word": "believe",
+          "pos": "v.",
+          "meaning": "相信"
+        },
+        {
+          "word": "deceive",
+          "pos": "v.",
+          "meaning": "欺骗"
+        },
+        {
+          "word": "perceive",
+          "pos": "v.",
+          "meaning": "察觉"
+        }
+      ],
+      "examples": [
+        {
+          "en": "I received a package from the moon; postage was three cookies.",
+          "zh": "我收到月球寄来的包裹，邮费是三块饼干。",
+          "cloze": "I ______ a package from the moon; postage was three cookies."
+        },
+        {
+          "en": "She received a gold star for the neatest desk in class.",
+          "zh": "她因课桌最整洁，收到一颗金星。",
+          "cloze": "She ______ a gold star for the neatest desk in class."
+        }
+      ],
+      "mnemonic": {
+        "tip": "re-(回)+ceive(拿，抓住)→拿回来→收到；同族词 believe/deceive/perceive 都以 -ceive 结尾",
+        "roots": [
+          "re- 回",
+          "ceive/cept 拿，抓住"
+        ]
+      },
+      "phrases": [
+        {
+          "en": "receive a letter",
+          "zh": "收到一封信"
+        },
+        {
+          "en": "receive a warm welcome",
+          "zh": "受到热烈欢迎"
+        }
+      ],
+      "inflections": [
+        {
+          "form": "receives",
+          "label": "第三人称单数"
+        },
+        {
+          "form": "received",
+          "label": "过去式"
+        }
+      ],
+      "examPoints": [
+        {
+          "level": "junior",
+          "content": "词义辨析：receive(收到，客观上接到) / accept(接受，主观上愿意)：I received an invitation but didn't accept it. 我收到邀请但没接受；拼写 ei/ie 规律：i before e except after c，ceive 中 c 后是 ei"
+        },
+        {
+          "level": "senior",
+          "content": "写作表达：receive widespread attention 受到广泛关注；be widely received 被广泛接受；名词 reception(接待、接收)、receiver(接收器)"
+        }
+      ]
+    }
+  ]
+}
